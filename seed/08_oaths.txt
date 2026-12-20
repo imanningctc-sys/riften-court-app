@@ -1,0 +1,129 @@
+The Riften Guard | OathsTab 1
+
+THE RIFTEN GUARD
+THE OATHS OF SERVICE, LOYALTY, AND OFFICE
+Riften Hold — Skyrim
+PREAMBLE
+Service within the Riften Guard is not merely an occupation, nor is its authority a privilege to be exercised for personal benefit. It is an obligation undertaken in the service of the Hold, its lawful government, and the people entrusted to its protection.
+Every member shall enter service through an oath appropriate to their responsibilities. Those entrusted with specialized duties shall undertake additional oaths binding them to the particular obligations of their office.
+An oath shall be given freely, understood fully, and regarded as a solemn commitment.
+The following oaths shall govern entry into the Guard, appointment to its specialized Divisions, and assumption of command.
+
+I. THE OATH OF THE RIFTEN GUARD
+General Oath of Enlistment
+To be sworn by every Recruit upon acceptance into the Riften Guard and before entering regular service.
+"I, [Name], do solemnly swear my service to the Riften Guard and to the lawful government of the Hold of the Rift.
+I pledge my loyalty to the Jarl, my obedience to lawful command, and my devotion to the protection of this Hold and its people.
+I shall uphold the Lex Imperii and the Code of the Rift, enforce the law without unlawful prejudice, and exercise the authority entrusted to me with discipline and restraint.
+I shall not abuse my position, betray my comrades, neglect my duties, or employ the authority of the Guard for personal gain.
+I shall defend the innocent, stand against those who threaten the peace, and fulfill my responsibilities regardless of hardship or danger.
+I acknowledge that my rank is a responsibility, my authority a trust, and my service an obligation.
+So long as I wear the arms of the Riften Guard, I shall uphold its standards and honor the oath I have given.
+By my word and by my honor, I swear."
+
+II. THE OATH OF THE JARLSGUARD
+Oath of the Jarl's Protectors
+To be sworn by all members upon acceptance into the Jarlsguard Division.
+"I, [Name], do solemnly swear myself to the protection of the Jarl of the Rift and those placed under the protection of the Jarl's authority.
+I pledge my strength, vigilance, and loyalty to the preservation of the Jarl, the Jarl's family, the Housecarl, the Court, and all persons entrusted to my protection.
+I shall remain watchful where others grow careless, steadfast where others falter, and resolute where danger approaches.
+I shall not abandon my charge, disclose the weaknesses of those I protect, or permit personal ambition, fear, or bribery to compromise my duty.
+I shall stand between those entrusted to my protection and those who would bring them harm.
+I shall obey lawful command, maintain the discipline of my station, and remember that the failure of a protector may carry consequences beyond their own life.
+My vigilance shall not waver. My loyalty shall not be purchased. My duty shall not be abandoned.
+I am the shield of the Jarl. I stand so that the Jarl may stand.
+By my honor, my life, and my sworn service, I pledge myself."
+
+III. THE OATH OF THE JUDICIAL AND INVESTIGATIONS DIVISION
+Public Oath of Judicial Service
+To be sworn by members of the Judicial and Investigations Division upon appointment.
+"I, [Name], do solemnly swear my service to the Judicial and Investigations Division of the Riften Guard.
+I pledge myself to the pursuit of truth, the examination of evidence, the discovery of wrongdoing, and the administration of justice within the lawful jurisdiction of the Hold.
+I shall neither conceal the guilty nor condemn the innocent. I shall not permit wealth, title, influence, fear, or personal allegiance to corrupt my judgment.
+I shall investigate without prejudice, hear without favor, and judge according to the law.
+I shall preserve the integrity of evidence, protect the confidentiality of legitimate proceedings, and uphold the authority entrusted to this Division.
+I shall investigate those who threaten the peace of the Hold, whether their instruments be steel, coin, deceit, forbidden knowledge, or powers beyond ordinary understanding.
+I recognize that justice requires vigilance, that truth may be concealed, and that those entrusted with its discovery must remain disciplined.
+I shall serve the law, protect the Hold, and discharge the duties of my office without fear or favor.
+By my word and by my honor, I swear."
+
+IV. THE SEALED OATH OF THE JUDICIAL AND INVESTIGATIONS DIVISION
+Oath of the Inner Office
+RESTRICTED — MEMBERS OF THE JUDICIAL AND INVESTIGATIONS DIVISION ONLY
+To be administered privately, following the Public Oath, to members entrusted with the Division's confidential intelligence, occult investigations, and internal security responsibilities.
+"I, [Name], having entered the service of the Judicial and Investigations Division, do now swear to undertake the duties entrusted to its inner office.
+I acknowledge that the work of this Division extends beyond the public hearing, beyond the written accusation, and beyond the judgments witnessed within the Court.
+I shall seek what is concealed, examine what is forbidden, and pursue those threats which cannot be confronted through ordinary means.
+I shall not permit the unknown to become an excuse for ignorance, nor shall I allow fear to prevent the fulfillment of my duties.
+I shall guard the identities of those who serve this office, protect its legitimate intelligence, and preserve the confidentiality of its investigations.
+I shall neither reveal its protected methods to the unentitled nor permit its knowledge to fall into the hands of those who would use it against the Hold.
+I shall recognize no wealth, title, reputation, or influence as sufficient reason to abandon a lawful investigation.
+I shall remember that corruption may wear the robes of nobility, treason may speak with the voice of loyalty, and danger may present itself beneath the appearance of innocence.
+I shall remain watchful against those who would undermine the Jarl, threaten the Hold, or employ forces beyond the understanding of ordinary men.
+I accept the burden of knowledge, the necessity of discretion, and the responsibility of the office to which I have been admitted.
+What is entrusted to me shall remain guarded. What is discovered shall be brought to account. What threatens the Hold shall not be permitted to flourish through my negligence.
+I shall see what others cannot, uncover what others conceal, and remain unseen where duty requires it.
+By my oath, my silence, and my service, I am bound."
+
+V. THE OATH OF COMMAND
+Oath of Officers and Appointed Commanders
+To be sworn upon promotion to commissioned command or appointment as a Marshal or Warden.
+"I, [Name], having been entrusted with authority within the Riften Guard, do solemnly swear to exercise my command with discipline, judgment, and integrity.
+I shall lead those placed beneath my authority, protect their welfare, correct their deficiencies, and hold them accountable for their conduct.
+I shall not mistake rank for privilege, command for ownership, or obedience for the surrender of lawful judgment.
+I shall issue orders with purpose, enforce discipline without prejudice, and never demand of my subordinates that which I would refuse to undertake myself.
+I shall preserve the strength of my unit, cooperate with the wider Guard, and remain answerable for the actions and condition of those entrusted to my command.
+I shall not employ my office for personal advancement, private vengeance, or unlawful influence.
+I accept that command carries responsibility beyond the individual, and that failure of leadership may endanger those under my authority and the Hold itself.
+I pledge my judgment, loyalty, and service to the Jarl, the lawful government of the Rift, and the institution I have been entrusted to lead.
+I shall command with honor, serve with discipline, and answer for my decisions.
+By my word and by my honor, I swear."
+
+VI. THE OATH OF THE JUDICIAL MARSHAL
+Oath of the Division's Chief
+RESTRICTED — MARSHAL-CAPTAIN OF THE JUDICIAL AND INVESTIGATIONS DIVISION
+An additional oath administered upon appointment as Marshal-Captain of the Judicial and Investigations Division.
+"I, [Name], having been entrusted with the command of the Judicial and Investigations Division, do solemnly swear to preserve its authority, discipline, and purpose.
+I shall direct its investigations, safeguard its knowledge, and ensure that its members remain loyal to their duties and the lawful government of the Hold.
+I shall see that no investigation is abandoned merely because the accused possesses influence, and no judgment is corrupted by the ambitions of those who seek to command it.
+I shall preserve the distinction between what must be known, what must be proven, and what must remain entrusted only to those authorized to bear it.
+I shall maintain the Division's vigilance against criminal, political, magical, and occult threats, and ensure that its specialized knowledge is neither squandered nor abused.
+I shall answer to the Jarl and the lawful authority of the Hold, preserve the supremacy of Imperial law, and never mistake the secrecy of my office for freedom from accountability.
+I accept the weight of this appointment and the consequences of its failure.
+Where the law cannot see, I shall investigate. Where the truth is concealed, I shall uncover it. Where the Hold is threatened, I shall not look away.
+By my authority, my oath, and my service, I swear."
+
+VII. ADMINISTRATION OF THE OATHS
+7.1 Entry into Service
+The General Oath of the Riften Guard shall be administered to every accepted Recruit before the commencement of regular service.
+7.2 Specialized Appointments
+Members entering the Jarlsguard or Judicial and Investigations Division shall undertake the appropriate additional oath before assuming their specialized responsibilities.
+7.3 Confidential Oaths
+The Sealed Oath of the Judicial and Investigations Division shall be administered privately.
+Its contents and administration shall be restricted to authorized members of the Division and those lawfully entrusted with oversight of its affairs.
+7.4 Command Appointments
+The Oath of Command shall be administered upon appointment to the appropriate command position.
+The Judicial Marshal shall additionally undertake the Oath of the Judicial Marshal.
+7.5 Renewal of Service
+An oath shall remain binding throughout the member's service unless lawfully released from that obligation.
+A change in assignment or promotion shall not automatically dissolve an existing oath.
+
+7.6 Breach of Oath
+A member who knowingly betrays the obligations of their oath may be subject to disciplinary proceedings, removal from appointment, dismissal, or judicial proceedings where their conduct constitutes an offense under applicable law.
+
+FINAL DECLARATION
+The oaths contained herein constitute the formal pledges of service and responsibility within the Riften Guard.
+They shall be administered with due solemnity and preserved as part of the institution's traditions.
+Let every member understand the weight of the words they speak.
+To serve is to pledge. To command is to answer. To betray one's oath is to betray the trust of the Hold.
+THE RIFTEN GUARD
+Order. Justice. Protection.
+
+Officiated By The Following Signatures
+
+High Commander of the Riften Guard
+
+BY ORDER OF THE HIGH COMMANDER
+Under the authority of the lawful government of the Hold of the Rift.
+THE RIFTEN GUARD
+Order. Justice. Protection.

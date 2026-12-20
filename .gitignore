@@ -1,0 +1,14 @@
+node_modules/
+dist/
+client/dist/
+*.db
+*.db-wal
+*.db-shm
+*.db-*
+data/session.secret
+data/uploads/letters/*
+!data/uploads/letters/.gitkeep
+/uploads/
+.env
+.DS_Store
+*.log

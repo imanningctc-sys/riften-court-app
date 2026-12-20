@@ -1,0 +1,400 @@
+THE CODE OF THE RIFT
+Established Under the Authority of Jarl Yulius Fairir and Lady Reagent Yavara Veloth
+TABLE OF CONTENTS 
+THE CODE OF THE RIFT        1
+TABLE OF CONTENTS        1
+ARTICLE I. GENERAL PROVISIONS        2
+1.1 AUTHORITY        2
+1.1.1 Authority of the Jarl and Lord Regent        3
+1.2 JURISDICTION        3
+1.3 CLASSIFICATION OF CRIMES        4
+1.3.1 Petty Crimes        4
+1.3.2 High Crimes        4
+1.3.3 Capital Crimes        5
+1.3.4 Banishment        6
+ARTICLE II. CIVIL CODE        6
+2.1 COMMERCE AND LICENSURE        6
+2.1.1 Permits and Licenses        6
+2.1.2 Restricted Mine Access        6
+2.1.3 Commercial Responsibilities        7
+2.2 PROPERTY CODE AND CRIMES AGAINST COMMERCE        8
+2.2.1 Rental System        8
+2.2.3 Purchasing Property        8
+2.2.4 Silver Test Requirement        9
+2.2.5 Sub-Renting and Leasing        9
+2.3 CONTRACTS        9
+2.4 REPOSSESSION OF PROPERTY AND SUBTENANT AGREEMENTS        11
+ARTICLE III. CRIMINAL CODE        11
+3.1 CRIMES AGAINST A PERSON        12
+3.1.1 Murder        12
+3.1.2 Attempted Murder        12
+3.1.3 Assault        12
+3.1.4 Unlawful Detainment        12
+3.1.5 Extortion        12
+3.1.6 Harassment        13
+3.1.7 Threats with a Deadly Weapon        13
+3.1.8 Assault with a Deadly Weapon        13
+3.1.9 Slave Trading and Unlawful Bondage        14
+3.2 PROPERTY CRIMES        14
+3.2.1 Thievery and Banditry        14
+3.2.2 Criminal Trespass        14
+3.2.3 Burglary        15
+3.2.4 Vandalism        15
+3.2.5 Desecration of a Tomb or Shrine        15
+3.2.6 Destruction or Theft of Crops        16
+3.2.7 Possession of Hold Property        16
+3.2.8 Fraud and Deception        16
+3.3 CRIMES AGAINST THE HOLD        17
+3.3.1 Treason        17
+3.3.3 Concealment of Identity        17
+3.3.4 Threats Against a Noble or Court Officer        18
+3.3.5 Assault Upon a Noble or Court Officer        18
+3.3.6 Impersonation of a Court Official        18
+3.3.7 Obstruction of Official Duties        18
+3.3.8 Public Indecency        19
+3.3.9 Possession of Illegal Substances        19
+3.3.10 Possession of Prohibited Tomes and Magical Works        19
+3.3.11 Possession of Protected Garments and Equipment        20
+3.3.12 Disturbance of the Peace        21
+3.4 Resisting Arrest / Evading Authority        21
+3.4.1 Resistance  and Evasion        21
+3.4.2 Bribery and Corruption        21
+3.4.3 False Testimony        22
+3.4.4 False Accusation        22
+
+
+________________
+
+
+ARTICLE I. GENERAL PROVISIONS
+1.1 AUTHORITY
+The Code of the Rift establishes the civil, criminal, diplomatic, and governmental laws of the Hold of The Rift and its subjects. All persons within the Hold are subject to this Code unless otherwise protected by lawful immunity or treaty.
+1.1.1 Authority of the Jarl and Lord Regent
+The Hold of The Rift remains subject to the laws and authority of the Empire and the lawful Imperial government. However, within the Hold's jurisdiction, the Jarl or Lord Regent shall serve as the highest governing authority of The Rift.
+The Jarl or Lord Regent shall have final authority over matters of civil administration, enforcement of this Code, property, commerce, appointments, sentencing, and the governance of the Hold, except where expressly limited by Imperial law, treaty, or other binding authority of the Empire.
+Where a dispute arises concerning the interpretation, enforcement, or application of this Code, the ruling of the Jarl or Lord Regent shall be final within the Hold unless superseded by lawful Imperial authority.
+The Court of the Rift, Steward, Magistrates, Guards, Nobles, and all other officers of the Hold shall exercise their authority subject to the Jarl or Lord Regent.
+Nothing within this Code shall be interpreted as granting an officer of the Court or Hold authority superior to that of the Jarl or Lord Regent.
+1.2 JURISDICTION
+The authority of this Code extends throughout The Rift, including:
+* The City of Riften
+* The Thaneship of Ivarstead, and Shor’s Stone
+* All roads, settlements, ratways, and properties lawfully recognised under the Hold
+* All subject, auxiliary, or vassalized territories
+1.3 CLASSIFICATION OF CRIMES
+Punishment shall be determined by the Court of The Rift. Criminal offences under this Code are classified as:
+* Petty Crimes
+* High Crimes
+* Capital Crimes
+The classification of an offence shall determine the range of punishment available to the Court.
+1.3.1 Petty Crimes
+Petty Crimes are lesser offences causing limited harm to persons, property, or the peace of the Hold.
+Punishments may include:
+* Fines
+* Restitution
+* Forced Labor
+* Confiscation of unlawfully obtained goods
+* Short-term detention
+* Other reasonable penalties ordered by the Court
+A Petty Crime may be resolved without a formal hearing unless the accused contests the charge or punishment.
+
+
+1.3.2 High Crimes
+High Crimes are serious offences involving substantial harm, significant property loss, threats to public order, repeated criminal conduct, or offences otherwise designated as High Crimes under this Code.
+
+
+Punishments may include:
+* Fines
+* Restitution
+* Confiscation of property connected to the offence
+* Imprisonment
+* Temporary Banishment from the Hold
+* Loss or restriction of licenses, offices, or privileges
+* Other penalties permitted by law
+
+
+A person accused of a High Crime may request a hearing before the Court.
+1.3.3 Capital Crimes
+Capital Crimes are the most serious offences recognised under the laws of the Rift, including offences expressly designated as Capital Crimes under this Code.
+Punishments may include:
+* Imprisonment
+* Permanent Banishment from the Hold
+* Confiscation of property
+* Loss of title or office
+* Execution, where expressly authorised by law
+A Capital Crime shall require a formal hearing before the Court. No person shall be punished for a Capital Crime without a finding of guilt following such a hearing.
+
+
+1.3.4 Banishment
+Temporary Banishment prohibits a convicted person from entering or remaining within the Rift for a period established by the Court. The Court may establish conditions for the person's eventual return.
+Permanent Banishment prohibits a convicted person from entering or remaining within the Rift indefinitely, unless the ruling is later revoked by the lawful authority of the Rift.
+________________
+
+
+ARTICLE II. CIVIL CODE
+2.1 COMMERCE AND LICENSURE
+2.1.1 Permits and Licenses
+
+
+The Court of The Rift may require a permit or license for activities, occupations, businesses, properties, or restricted areas where regulation is necessary for the safety, security, or orderly operation of the Hold.
+
+
+A permit or license grants only the authority specifically stated therein and does not grant ownership of property or immunity from the laws of the Rift.
+
+
+Certain guilds, businesses, organisations, and individuals may be required to obtain a permit before engaging in regulated activities or receiving access to restricted property.
+
+
+2.1.2 Restricted Mine Access
+
+
+Access to certain mines, quarries, or other resource sites within the Hold may be restricted by order of the Court.
+
+
+Guilds, companies, organisations, or individuals seeking regular access to such locations must obtain a valid permit from the Court or authority designated by the Court.
+
+
+Where access to a mine is controlled by a key or other means of entry, keys may only be issued to persons or organisations holding valid authorization to access that location.
+
+
+A permit may specify:
+
+
+* The person, guild, or organisation authorised;
+* The location to which access is granted;
+* The duration of the authorization;
+* The resources or activities permitted; and
+* Any conditions imposed by the issuing authority.
+
+
+Entering a restricted mine without lawful authorization may constitute Criminal Trespass, while removing resources belonging to another may constitute Theft or another applicable offence.
+
+
+Permits may be suspended or revoked for violation of their conditions, misuse of access, damage to Hold property, or violation of the laws of the Rift.
+2.1.3 Commercial Responsibilities
+Owners of commercial property operating within the Hold are responsible for ensuring their establishment maintains reasonable and regular availability to the public. An owner may fulfil this obligation personally or through authorised employees.
+All commercial establishments shall maintain an accurate record of their normal operating hours with the Court of The Rift. Any permanent change to such hours shall be reported to the Court. Businesses are expected to remain reasonably available during their registered hours unless prevented by emergency, temporary closure, or other reasonable cause without notification to the Court.
+Failure to maintain reasonable availability shall be addressed as follows:
+* First Violation: Formal warning and notice to correct the violation.
+* Second Violation: Fine as determined by the Court.
+* Third Violation: The Court may reevaluate the establishment’s continued ownership or right of occupancy and determine whether reassignment, repossession, or other corrective action is warranted.
+2.2 PROPERTY CODE AND CRIMES AGAINST COMMERCE
+The Steward may establish and collect lawful property taxes, levies, and fees necessary for the operation and maintenance of the Hold, subject to revocation by the Jarl or Lord Regent.
+2.2.1 Rental System
+The rental system is a weekly payment. Rental fees and taxes are due every Fridaas.
+2.2.2 Failure to Pay
+The property owner is automatically evicted, and all property within is subject to become the property of the Hold. It is highly recommended to pay rent as many days in advance as possible as well as to have any other tenants living within the property be owners as well, as anyone listed as owner is able to pay rent. A forgeable key will need to be purchased/crafted to grant keys to a co-owner.
+2.2.3 Purchasing Property
+The system might allow for anyone to buy a vacant home if they possess the gold for the purchase price (first come, first serve); however, the Court of The Rift will continue to be involved in granting property to interested parties. Anyone interested in vacant property MUST register their interest with a member of the Court, so that the interested parties can all be vetted and approved to reside within The Rift. Anyone buying property before receiving approval from the Hold WILL be evicted, and any purchase/rent paid will not be refunded, no exceptions.
+2.2.4 Silver Test Requirement
+All property owners (including co-owners) will be subject to a Silver Test for the purpose of ensuring no supernatural threats reside within the hold. Refusal to submit to the test results in relinquishing currently owned property or automatic denial of interest in property.
+2.2.5 Sub-Renting and Leasing
+All property is leased to the renter, and as such is subject to eviction and repossession by the Hold, subject to local laws and regulations.
+2.3 CONTRACTS
+The Court recognises lawful contracts entered willingly between persons, businesses, or organisations operating within the Hold.
+A contract shall be considered valid and enforceable when:
+
+
+Agreement — All parties must willingly agree to the terms of the contract. A contract obtained through threats, coercion, or unlawful force shall not be recognised.
+Clear Terms — The contract must establish, in reasonably clear terms, the obligations of each party, including any payment, goods, services, deadlines, or other duties required.
+Competent Parties — Each party must possess the lawful authority to enter the agreement. A person may not enter a contract on behalf of another person, business, or organisation without proper authority.
+Lawful Purpose — A contract may not require a party to commit a crime or otherwise violate the laws of the Hold. Such terms shall be considered void and unenforceable.
+Consideration — Each party must provide, promise, or otherwise receive something of value as part of the agreement. Gifts or promises made without an exchange of obligation shall not constitute a contract unless otherwise recognised by law.
+Proof of Agreement — A contract may be established through a written document bearing the names and marks or signatures of the parties. Where no written contract exists, the Court may recognise other credible evidence of an agreement, including witnesses, correspondence, records of payment, or evidence of performance.
+Witnesses — Witnesses are not required for an ordinary contract unless required by another law. However, the presence of witnesses may be considered evidence supporting the validity of an agreement.
+Registration — Contracts need not be filed with the Court to be valid unless specifically required by law. Parties may voluntarily register a contract with the appropriate authority for additional proof of its terms.
+
+
+2.3.1 ENFORCEMENT
+
+
+A party who believes another party has breached a lawful contract may petition the Court for enforcement.
+
+
+Upon finding a valid contract and a breach thereof, the Court may order performance of the agreement, payment of damages, return of property, or another
+2.4 REPOSSESSION OF PROPERTY AND SUBTENANT AGREEMENTS
+Property owners may create lawful agreements with subtenants for the rental or use of rooms, buildings, storage, supplies, services, or other property matters.
+Tenants and property owners shall respect the privacy and lawful use of rented property. Entering, searching, removing items, or interfering with rented space without lawful authority may result in a civil fine or criminal charges when appropriate.
+Subrented property may not be repossessed without Court approval. The requesting property owner must show that the tenant has missed at least two payments over two weeks and that a good faith effort was made to contact the tenant. Evidence shall be presented to the Jarl, Steward, or Magistrate for review.
+If repossession is approved, the Steward or an authorised assistant shall handle any locks, keys, access changes, or redistribution of the rented space.
+For primary property under direct Court authority, including residences, shops, forts, keeps, or other official holdings, the Court may evict an owner or occupant for unpaid rent, abandonment, or other lawful cause. Such decisions rest solely with the Jarl or Steward.
+Items lawfully repossessed shall serve as payment due. Once repossession is ordered and completed, no further compensation may be pursued for the missed payments covered by the repossessed property.
+This section does not limit the authority of the Court and serves primarily as guidance for citizens who subrent property.
+________________
+
+
+ARTICLE III. CRIMINAL CODE
+3.1 CRIMES AGAINST A PERSON
+3.1.1 Murder
+The act of Murder against another person, whether committed with premeditation, in the heat of passion, through reckless disregard for life, or by criminal negligence, where death was the intended, likely, or resulting consequence of the act.
+* Murder constitutes a Capital Crime
+3.1.2 Attempted Murder
+A person commits a crime under this subsection when they intentionally attempt to kill another person, but the act does not result in murder.
+* Committing an offense under this subsection shall be charged as a High Crime.
+3.1.3 Assault
+A person commits Assault when they intentionally:
+* Cause bodily harm to another person
+   * Malicious conduct constitutes a High Crime
+   * Negligent or reckless conduct constitutes a Petty Crime
+* Threaten bodily harm to another person
+   * Mere threats shall constitute a Petty Crime
+3.1.4 Unlawful Detainment
+A person commits an offence under this subsection if they knowingly restrain, abduct, imprison, or otherwise deprive another person of their liberty without lawful authority.
+* Committing an offence under this subsection is a High Crime.
+3.1.5 Extortion
+A person commits an offence under this subsection if they obtain or attempt to obtain money, property, services, or favours through threats, intimidation, or coercion.
+* Committing an offence under this subsection is a High Crime.
+3.1.6 Harassment
+A person commits an offence under this subsection if they knowingly engage in repeated conduct intended to alarm, intimidate, or distress another person.
+* Committing an offence under this subsection is a Petty Crime.
+* Repeated offences may be charged as a High Crime.
+3.1.7 Threats with a Deadly Weapon
+A person commits an offence under this subsection if they intentionally display, brandish, point, or otherwise use a deadly weapon in a threatening manner to place another person in reasonable fear of bodily harm or death. A deadly weapon shall include any weapon or implement reasonably capable of causing death or grievous bodily harm when used in the manner threatened.
+* Committing an offence under this subsection is a High Crime.
+* Where the conduct demonstrates clear intent to kill, the offence may instead be charged as Attempted Murder.
+3.1.8 Assault with a Deadly Weapon
+A person commits an offence under this subsection if they intentionally or recklessly cause bodily harm to another person through the use of a deadly weapon or other means reasonably capable of causing death or grievous bodily harm.
+* Committing an offence under this subsection is a High Crime.
+* Where the act demonstrates clear intent to kill, it may instead be charged as Attempted Murder.
+* Where death results, the offence shall be charged as Murder.
+3.1.9 Slave Trading and Unlawful Bondage
+A person commits an offence under this subsection if they knowingly purchase, sell, traffic, transfer, or hold another person in involuntary servitude without lawful authority.
+* Committing an offence under this subsection is a High Crime.
+* Organised or repeated trafficking, or trafficking resulting in death or grievous harm, may constitute a Capital Crime
+3.2 PROPERTY CRIMES
+3.2.1 Thievery and Banditry
+Thievery
+
+A person attempts or commits Thievery by knowingly depriving another of property.
+* Property exceeding 1000 septims constitutes a High Crime
+* Property below 1000 septims constitutes a Petty Crime
+* Third offences shall be charged as a High Crime
+Banditry
+
+A person attempts or commits Banditry by taking property under threat of violence.
+* Property exceeding 500 septims constitutes a High Crime
+* Property below 500 septims constitutes a Petty Crime
+* Third offences are automatically charged as a High Crime
+3.2.2 Criminal Trespass
+A person commits Criminal Trespass by knowingly entering or remaining upon property after being informed they are unwelcome.
+* Trespass during Closed Court constitutes a High Crime.
+* Trespass committed to further another offence constitutes a High Crime.
+* Negligent or reckless trespass constitutes a Petty Crime.
+* A person found sleeping on private property shall not be presumed to have knowingly trespassed solely because they were found there. The property holder is advised to order the person to depart. Refusing to depart after being given reasonable notice constitutes Criminal Trespass.
+3.2.3 Burglary
+A person commits an offence under this subsection if they unlawfully enter a structure or enclosed property with the intent to commit another crime therein.
+* Committing an offence under this subsection is a High Crime.
+3.2.4 Vandalism
+A person commits an offence under this subsection if they intentionally damage, deface, or destroy the property of another.
+* Committing an offense under this subsection resulting in minor damage is a Petty Crime.
+* Committing an offense under this subsection resulting in substantial damage is a High Crime.
+3.2.5 Desecration of a Tomb or Shrine
+A person commits an offence under this subsection if they intentionally damage, deface, disturb, loot, or otherwise profane a tomb, crypt, burial site, shrine, temple, or other place dedicated to the honoured dead or the worship of the Divines.
+* Committing an offense under this subsection resulting in minor damage is a High Crime.
+* Committing an offence under this subsection involving the disturbance of remains, theft of funerary items, or significant damage to a sacred site is a Capital Crime.
+3.2.6 Destruction or Theft of Crops
+A person commits an offence under this subsection if they intentionally damage, destroy, harvest, remove, or steal crops, produce, or other cultivated agricultural goods belonging to another without lawful authority.
+* All cultivated crops shall be considered the lawful property of the farmer or landholder responsible for their cultivation, regardless of whether the farmer is present at the time. The absence of the farmer shall not constitute permission to harvest or remove their crops.
+* Committing an offence under this subsection resulting in minor loss is a Petty Crime.
+* Committing an offence under this subsection resulting in substantial loss, damage to a harvest, or impairment of a farm's ability to produce food is a High Crime.
+* Repeated offences under this subsection may be charged as a High Crime regardless of the value of the crops involved.
+
+
+3.2.7 Possession of Hold Property
+A person commits this crime when they possess any portion of Guard Armour, official Guard equipment, or other Hold property without lawful authority, or when such property was lawfully appropriated but unlawfully retained. If you are not a Guard or otherwise authorised by the Court, it is illegal to possess Guard Armour or restricted Hold property.
+* Committing an offense under this subsection shall be charged as a High Crime.
+* If the unlawfully possessed or retained Hold property is valued over 10,000 septims, the offence shall be charged as a Capital Crime.
+3.2.8 Fraud and Deception
+A person commits an offence under this subsection if they knowingly obtain coin, property, services, or legal advantage through deliberate misrepresentation, deceit, or false dealing.
+* Minor offences constitute a Petty Crime.
+* Fraud involving substantial value, repeated offenses, or serious harm to another shall constitute a High Crime.
+3.3 CRIMES AGAINST THE HOLD
+3.3.1 Treason
+A person commits Treason when they knowingly conspire with, materially aid, or act on behalf of a foreign power, hostile force, or rebellious faction for the purpose of overthrowing, subverting, or waging conflict against the lawful rule of Skyrim or any of its Holds.
+This includes:
+* Taking up arms against Skyrim or any lawful Hold on behalf of a foreign or rebellious power.
+* Organising, recruiting for, or knowingly participating in rebellion against lawful rule.
+* Providing weapons, supplies, coin, intelligence, shelter, or other material aid to hostile or rebellious forces.
+* Revealing military, defensive, governmental, or otherwise protected information for the benefit of such forces.
+* Harbouring or knowingly concealing enemy agents, insurgents, or persons actively sought for Treason.
+* Sabotaging the defences, government, infrastructure, or security of a Hold for the benefit of a hostile or rebellious force.
+Treason constitutes a Capital Crime.
+3.3.3 Concealment of Identity
+A person commits an offence under this subsection if they knowingly wear a mask, hood, face covering, or other disguise to conceal their identity within the City of Riften or Thaneships in the Rift. This subsection does not apply to persons acting in an official capacity or with permission of the Court.
+* Committing an offence under this subsection is a Petty Crime.
+* A second or subsequent offense under this subsection may be charged as a High Crime at the discretion of the Court.
+3.3.4 Threats Against a Noble or Court Officer
+A person commits an offence under this subsection if they intentionally threaten bodily harm, death, or unlawful action against a Noble, Court Officer, or their appointed representative.
+* Committing an offence under this subsection is a High Crime.
+* Threats of bodily harm, death, assassination, or other unlawful action directed against the Jarl or Lord Regent shall constitute a Capital Crime.
+3.3.5 Assault Upon a Noble or Court Officer
+A person commits an offence under this subsection if they intentionally cause bodily harm to a Noble, Court Officer, or their appointed representative while such person is acting in an official capacity.
+* Committing an offence under this subsection is a Capital Crime.
+3.3.6 Impersonation of a Court Official
+A person commits an offence under this subsection if they knowingly represent themselves as a Noble, Court Officer, Guard, or other official of the Court or Hold without lawful authority.
+* Committing an offence under this subsection is a High Crime.
+* A person representing themselves as the Upper Nobility is a Capital Crime.
+3.3.7 Obstruction of Official Duties
+A person commits an offence under this subsection if they knowingly interfere with, hinder, or obstruct a Noble, Court Officer, Guard, or other lawful official in the performance of their duties.
+* Committing an offence under this subsection is a Petty Crime.
+* Repeated offenses or acts resulting in significant disruption may be charged as a High Crime.
+3.3.8 Public Indecency
+A person commits Public Indecency when they intentionally or knowingly appear in a public place without clothing or armor sufficient to maintain public decency. Ignorance, cultural, or religious excuses shall not exempt a person from this subsection.
+A person found in violation shall first be ordered to correct their conduct.
+* First offence: Warning and corrective action.
+* Second offence: Petty Crime.
+* Repeated offences: Petty Crime, with additional penalties as determined by the Court.
+3.3.9 Possession of Illegal Substances
+A person commits an offence under this subsection if they knowingly possess, manufacture, distribute, sell, or transport a substance prohibited by the laws of the Rift.
+Prohibited substances may include Skooma, Moon Sugar intended for the manufacture of Skooma, and other substances designated as unlawful by the Court.
+* Simple possession of an illegal substance constitutes a Petty Crime.
+* Possession of a quantity reasonably indicating intent to distribute, sell, or manufacture constitutes a High Crime.
+* Sale, distribution, or manufacture of illegal substances constitutes a High Crime.
+* Repeated offences may be charged as a High Crime regardless of quantity.
+The Court may maintain a separate register of substances designated as prohibited or controlled without requiring amendment to this Code for each individual substance.
+3.3.10 Possession of Prohibited Tomes and Magical Works
+A person commits an offence under this subsection if they knowingly possess, sell, distribute, or use a magical tome, scroll, or other written work designated as prohibited by the Court without lawful authorization.
+The Court may designate magical works as prohibited where their use presents an unreasonable threat to life, public safety, or the security of the Hold.
+Prohibited works may include, but are not limited to, tomes containing Mass Paralysis or other magic capable of incapacitating multiple persons without their consent.
+* Unlawful possession of a prohibited tome constitutes a High Crime.
+* Use of prohibited magic against another person without lawful authority constitutes a High Crime, or another offence where the conduct satisfies the elements of that offence.
+* Sale, distribution, or deliberate instruction in prohibited magic constitutes a High Crime.
+* Use of prohibited magic resulting in death may constitute Murder or another applicable Capital Crime.
+A person lawfully authorized to study, transport, or possess a prohibited magical work for scholarly, governmental, or other approved purposes shall not be guilty under this subsection.
+3.3.11 Possession of Protected Garments and Equipment
+A person commits an offence under this subsection if they knowingly possess, wear, sell, transfer, or use protected garments, uniforms, insignia, or equipment reserved by law for a particular guild, office, military order, or authority without lawful authorization.
+Protected items may include:
+* Guard uniforms and armour;
+* Court or governmental uniforms;
+* Guild-specific uniforms or protected garments;
+* Official insignia, badges, seals, or identifying marks;
+* Equipment designated as restricted by the Court.
+* Unlawful possession of protected garments or equipment constitutes a Petty Crime.
+* Wearing or using protected garments or insignia for the purpose of impersonating an official constitutes a High Crime under this subsection and may additionally constitute Impersonation of a Court Official under 3.3.6.
+* Theft or unlawful removal of protected Hold property may additionally constitute an offence under 3.2.7.
+3.3.12 Disturbance of the Peace
+A person commits an offence when they knowingly engage in violent, threatening, excessively disruptive, or disorderly conduct in a public place that substantially disturbs the peace or lawful use of the area by others.
+* Minor disturbance: Petty Crime
+* Repeated or severe disturbance: High Crime
+
+
+
+
+
+
+3.4 Resisting Arrest / Evading Authority
+3.4.1 Resistance  and Evasion
+A person commits an offence when they knowingly resist, flee from, or otherwise evade a lawful arrest, detention, or order of a Guard or Court Officer.
+* Resistance or evasion: Petty Crime
+* Use of violence or a weapon while resisting: High Crime
+* Escape from lawful imprisonment: High Crime
+3.4.2 Bribery and Corruption
+A person commits an offence when they offer, provide, solicit, or accept coin, property, services, or favours in exchange for improperly influencing the actions or decisions of a Court Officer, Guard, Noble, or other official.
+* Offering or accepting a bribe: High Crime
+* Bribery involving the Jarl, Lord Regent, or matters of state: Capital Crime
+* An official who abuses their office for personal gain may additionally be subject to removal from office.
+3.4.3 False Testimony
+A person commits an offence when they knowingly provide false testimony, knowingly present fabricated evidence, or deliberately conceal material information while under lawful examination before the Court.
+* High Crime
+3.4.4 False Accusation
+Knowingly making a false accusation of a criminal offence against another person with intent to cause their arrest, punishment, or reputational harm constitutes a High Crime.
