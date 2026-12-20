@@ -1,18 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { Navigate, NavLink, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import { api, download } from './api.js';
-
-const ROLE_LABELS = {
-  jarl: 'Jarl',
-  head_steward: 'Head Steward',
-  steward: 'Steward',
-  court_member: 'Court Member',
-  guard: 'Guard / Viewer',
-};
-
-const isAdmin = (role) => role === 'jarl' || role === 'head_steward';
-const isStewardPlus = (role) => isAdmin(role) || role === 'steward';
-const isCourtPlus = (role) => isStewardPlus(role) || role === 'court_member';
+import { ROLE_LABELS, isAdmin, isStewardPlus, isCourtPlus } from './roles.js';
+import { Roster } from './components/Roster.jsx';
+import { SiteAdmin } from './components/SiteAdmin.jsx';
+import { CustomSections } from './components/CustomSections.jsx';
 
 function useAuth() {
   const [user, setUser] = useState(undefined);
@@ -34,6 +26,8 @@ function Login({ onLogin }) {
   const [mode, setMode] = useState('login');
   const [form, setForm] = useState({ username: '', password: '', code: '', display_name: '', character_name: '' });
   const [error, setError] = useState('');
+  const [settings, setSettings] = useState({ site_title: 'Court of the Rift', motto: 'City of Oaths', header_note: 'Riften Hold Management' });
+  useEffect(() => { api.get('/api/site').then((d) => setSettings(d.settings)).catch(() => {}); }, []);
   const set = (k, v) => setForm((f) => ({ ...f, [k]: v }));
   async function submit(e) {
     e.preventDefault();
@@ -51,8 +45,8 @@ function Login({ onLogin }) {
     <div className="login-wrap">
       <form className="card login-card stack" onSubmit={submit}>
         <div className="seal">R</div>
-        <h1>Court of the Rift</h1>
-        <p className="muted" style={{ textAlign: 'center', marginTop: 0 }}>Riften Hold Management · City of Oaths</p>
+        <h1>{settings.site_title || 'Court of the Rift'}</h1>
+        <p className="muted" style={{ textAlign: 'center', marginTop: 0 }}>{settings.header_note || 'Riften Hold Management'} · {settings.motto || 'City of Oaths'}</p>
         {mode === 'register' && <Field label="Invite code"><input value={form.code} onChange={(e) => set('code', e.target.value)} /></Field>}
         <Field label="Username"><input value={form.username} onChange={(e) => set('username', e.target.value)} autoComplete="username" /></Field>
         <Field label="Password"><input type="password" value={form.password} onChange={(e) => set('password', e.target.value)} autoComplete="current-password" /></Field>
@@ -74,8 +68,10 @@ function Login({ onLogin }) {
 
 function Shell({ user, onLogout, children }) {
   const [open, setOpen] = useState(false);
+  const [settings, setSettings] = useState({ site_title: 'Court of the Rift', site_subtitle: 'Mistveil Chancery' });
   const location = useLocation();
   useEffect(() => { window.scrollTo(0, 0); }, [location.pathname]);
+  useEffect(() => { api.get('/api/site').then((d) => setSettings(d.settings)).catch(() => {}); }, []);
   const links = [
     ['/', 'Dashboard'],
     isCourtPlus(user.role) && ['/holdings', 'Holdings & Rent'],
@@ -92,12 +88,13 @@ function Shell({ user, onLogout, children }) {
     ['/notices', 'Notices'],
     isAdmin(user.role) && ['/audit', 'Audit Log'],
     isAdmin(user.role) && ['/admin', 'Admin & Invites'],
+    isAdmin(user.role) && ['/settings', 'Site Settings'],
     ['/account', 'Account'],
   ].filter(Boolean);
   return (
     <div className="app-shell">
       <aside className={`sidebar ${open ? 'open' : ''}`}>
-        <p className="brand">Court of the Rift<small>Mistveil Chancery</small></p>
+        <p className="brand">{settings.site_title || 'Court of the Rift'}<small>{settings.site_subtitle || 'Mistveil Chancery'}</small></p>
         <nav className="nav">
           {links.map(([to, label]) => (
             <NavLink key={to} to={to} end={to === '/'} onClick={() => setOpen(false)}>{label}</NavLink>
@@ -124,7 +121,9 @@ function Dashboard({ user }) {
   if (!data) return <p>Opening the ledger…</p>;
   return (
     <div className="stack">
-      <h1>Chancery Overview</h1>
+      <h1>{data.settings?.dashboard_heading || 'Chancery Overview'}</h1>
+      {data.settings?.welcome_notice ? <div className="panel notice"><strong>{data.settings.site_title || 'Court of the Rift'}</strong><p>{data.settings.welcome_notice}</p><div className="muted">{data.settings.motto}</div></div> : null}
+      <CustomSections sections={data.custom_sections} empty="" />
       <div className="grid cards">
         <div className="card"><div className="muted">Holdings</div><div className="stat">{data.counts.holdings}</div></div>
         <div className="card"><div className="muted">Rent due / overdue</div><div className="stat">{data.counts.due} / {data.counts.overdue}</div></div>
@@ -303,52 +302,6 @@ function Holdings({ user }) {
   );
 }
 
-function Roster({ user }) {
-  const [data, setData] = useState(null);
-  const [holder, setHolder] = useState({ office_id: '', person_name: '' });
-  async function load() { setData(await api.get('/api/roster')); }
-  useEffect(() => { load(); }, []);
-  if (!data) return <p>Unrolling the court roll…</p>;
-  const tiers = [...new Set(data.offices.map((o) => o.tier_name))];
-  return (
-    <div className="stack">
-      <h1>Court Roster & Ranking</h1>
-      {tiers.map((tier) => (
-        <div className="panel" key={tier}>
-          <h2>{tier}</h2>
-          {data.offices.filter((o) => o.tier_name === tier).map((office) => (
-            <div key={office.id} style={{ marginBottom: '0.8rem' }}>
-              <div className="row">
-                <strong>{office.title}</strong>
-                {office.vacant && <span className="badge vacant">Vacant / TBD</span>}
-                {office.unofficial && <span className="badge unofficial">Unofficial</span>}
-              </div>
-              {office.holders.map((h) => (
-                <div key={h.id}>
-                  {h.person_name}
-                  {h.medals?.length ? <span className="muted"> · {h.medals.map((m) => m.medal_name).join(', ')}</span> : null}
-                  {isAdmin(user.role) && <button className="secondary" style={{ marginLeft: 8 }} onClick={async () => { await api.del(`/api/roster/holders/${h.id}`); load(); }}>Remove</button>}
-                </div>
-              ))}
-              {office.notes && <div className="muted">{office.notes}</div>}
-            </div>
-          ))}
-        </div>
-      ))}
-      {isAdmin(user.role) && (
-        <form className="panel row" onSubmit={async (e) => { e.preventDefault(); await api.post('/api/roster/holders', holder); setHolder({ office_id: '', person_name: '' }); load(); }}>
-          <select value={holder.office_id} onChange={(e) => setHolder({ ...holder, office_id: e.target.value })}>
-            <option value="">Assign to office</option>
-            {data.offices.map((o) => <option key={o.id} value={o.id}>{o.title}</option>)}
-          </select>
-          <input placeholder="Character name" value={holder.person_name} onChange={(e) => setHolder({ ...holder, person_name: e.target.value })} />
-          <button type="submit">Add holder</button>
-        </form>
-      )}
-    </div>
-  );
-}
-
 function Wages({ user }) {
   const [data, setData] = useState(null);
   async function load() { setData(await api.get('/api/wages')); }
@@ -470,7 +423,7 @@ function Trade({ user }) {
   );
 }
 
-function Lawbook() {
+function Lawbook({ user }) {
   const [codes, setCodes] = useState([]);
   const [slug, setSlug] = useState('code-of-the-rift');
   const [sections, setSections] = useState([]);
@@ -478,6 +431,8 @@ function Lawbook() {
   const [q, setQ] = useState('');
   const [results, setResults] = useState(null);
   const [decrees, setDecrees] = useState([]);
+  const [edit, setEdit] = useState(null);
+  const admin = isAdmin(user.role);
 
   async function loadCode(next = slug) {
     const data = await api.get(`/api/laws/codes/${next}`);
@@ -526,10 +481,36 @@ function Lawbook() {
               <div className="muted">{active.article} {active.classification && <span className="badge ember">{active.classification}</span>} {active.category && <span className="badge">{active.category}</span>}</div>
               <h2>{active.title}</h2>
               <div className="legal-body">{active.body || 'See the sections that follow.'}</div>
+              {admin && (
+                <div className="row" style={{ marginTop: 12 }}>
+                  <button className="secondary" onClick={() => setEdit({ ...active })}>Edit article</button>
+                  <button className="danger" onClick={async () => { if (confirm(`Delete ${active.title}?`)) { await api.del(`/api/laws/sections/${active.id}`); setEdit(null); loadCode(slug); } }}>Delete article</button>
+                </div>
+              )}
             </>
           ) : <Empty>Select a section.</Empty>}
         </div>
       </div>
+      {admin && (
+        <div className="row">
+          <button className="secondary" onClick={() => setEdit({ title: '', article: '', body: '', category: 'General', classification: '', code_slug: slug })}>Add article</button>
+        </div>
+      )}
+      {admin && edit && (
+        <form className="panel stack" onSubmit={async (e) => {
+          e.preventDefault();
+          if (edit.id) await api.put(`/api/laws/sections/${edit.id}`, edit);
+          else await api.post(`/api/laws/codes/${edit.code_slug || slug}/sections`, edit);
+          setEdit(null);
+          loadCode(slug);
+        }}>
+          <h2>{edit.id ? 'Edit Lawbook article' : 'New Lawbook article'}</h2>
+          <Field label="Title"><input value={edit.title} onChange={(e) => setEdit({ ...edit, title: e.target.value })} /></Field>
+          <Field label="Article"><input value={edit.article || ''} onChange={(e) => setEdit({ ...edit, article: e.target.value })} /></Field>
+          <Field label="Body"><textarea value={edit.body || ''} onChange={(e) => setEdit({ ...edit, body: e.target.value })} /></Field>
+          <div className="row"><button type="submit">Save article</button><button type="button" className="secondary" onClick={() => setEdit(null)}>Cancel</button></div>
+        </form>
+      )}
       <div className="panel">
         <h2>Court decrees</h2>
         {decrees.map((d) => <div key={d.id}><strong>{d.title}</strong> · {d.status}<p>{d.body}</p></div>)}
@@ -539,13 +520,15 @@ function Lawbook() {
   );
 }
 
-function GuardCodex() {
+function GuardCodex({ user }) {
   const [docs, setDocs] = useState([]);
   const [slug, setSlug] = useState('guard-charter');
   const [sections, setSections] = useState([]);
   const [active, setActive] = useState(null);
   const [q, setQ] = useState('');
   const [results, setResults] = useState(null);
+  const [edit, setEdit] = useState(null);
+  const admin = isAdmin(user.role);
   const readerDocs = docs.filter((d) => !['oaths', 'medals'].includes(d.slug));
 
   async function load(next) {
@@ -577,9 +560,32 @@ function GuardCodex() {
       <div className="law-layout">
         <div className="panel toc">{sections.map((s) => <button key={s.id} className={active?.id === s.id ? 'active' : ''} onClick={() => setActive(s)}>{s.title}</button>)}</div>
         <div className="panel">
-          {active && <><div className="muted">{active.article}</div><h2>{active.title}</h2><div className="legal-body">{active.body || 'See the sections that follow.'}</div></>}
+          {active && <><div className="muted">{active.article}</div><h2>{active.title}</h2><div className="legal-body">{active.body || 'See the sections that follow.'}</div>
+            {admin && (
+              <div className="row" style={{ marginTop: 12 }}>
+                <button className="secondary" onClick={() => setEdit({ ...active })}>Edit section</button>
+                <button className="danger" onClick={async () => { if (confirm(`Delete ${active.title}?`)) { await api.del(`/api/guard-codex/sections/${active.id}`); setEdit(null); load(slug); } }}>Delete section</button>
+              </div>
+            )}
+          </>}
         </div>
       </div>
+      {admin && <button className="secondary" onClick={() => setEdit({ title: '', article: '', body: '' })}>Add Guard Codex section</button>}
+      {admin && edit && (
+        <form className="panel stack" onSubmit={async (e) => {
+          e.preventDefault();
+          if (edit.id) await api.put(`/api/guard-codex/sections/${edit.id}`, edit);
+          else await api.post(`/api/guard-codex/${slug}/sections`, edit);
+          setEdit(null);
+          load(slug);
+        }}>
+          <h2>{edit.id ? 'Edit Guard Codex section' : 'New Guard Codex section'}</h2>
+          <Field label="Title"><input value={edit.title} onChange={(e) => setEdit({ ...edit, title: e.target.value })} /></Field>
+          <Field label="Article"><input value={edit.article || ''} onChange={(e) => setEdit({ ...edit, article: e.target.value })} /></Field>
+          <Field label="Body"><textarea value={edit.body || ''} onChange={(e) => setEdit({ ...edit, body: e.target.value })} /></Field>
+          <div className="row"><button type="submit">Save section</button><button type="button" className="secondary" onClick={() => setEdit(null)}>Cancel</button></div>
+        </form>
+      )}
     </div>
   );
 }
@@ -596,8 +602,8 @@ function Permissions({ user }) {
       <div className="panel table-wrap">
         <h2>Role permissions</h2>
         <table>
-          <thead><tr><th>Area</th><th>Jarl</th><th>Head Steward</th><th>Steward</th><th>Court</th><th>Guard</th></tr></thead>
-          <tbody>{(data.matrix || []).map((r) => <tr key={r.area}><td>{r.area}</td><td>{r.jarl}</td><td>{r.head_steward}</td><td>{r.steward}</td><td>{r.court_member}</td><td>{r.guard}</td></tr>)}</tbody>
+          <thead><tr><th>Area</th><th>Jarl</th><th>Head Steward</th><th>Admin</th><th>Steward</th><th>Court</th><th>Guard</th></tr></thead>
+          <tbody>{(data.matrix || []).map((r) => <tr key={r.area}><td>{r.area}</td><td>{r.jarl}</td><td>{r.head_steward}</td><td>{r.admin}</td><td>{r.steward}</td><td>{r.court_member}</td><td>{r.guard}</td></tr>)}</tbody>
         </table>
       </div>
       <div className="panel">
@@ -632,18 +638,42 @@ function Permissions({ user }) {
 function Oaths({ user }) {
   const [data, setData] = useState(null);
   const [form, setForm] = useState({ name: '', oath_text_id: '', sworn_on: '', witness: '', notes: '' });
+  const [textForm, setTextForm] = useState(null);
   async function load() { setData(await api.get('/api/oaths')); }
   useEffect(() => { load(); }, []);
   if (!data) return <p>Opening the oath-roll…</p>;
   return (
     <div className="stack">
       <h1>Sworn Oaths Registry</h1>
+      {isAdmin(user.role) && <button className="secondary" onClick={() => setTextForm({ numeral: '', title: '', body: '', oath_text: '', restricted: false })}>Add official oath</button>}
       {data.texts.map((oath) => (
         <div className="panel" key={oath.id}>
           <div className="row"><h2>{oath.numeral}. {oath.title}</h2>{oath.restricted ? <span className="badge ember">Restricted</span> : null}</div>
           <div className="legal-body">{oath.oath_text || oath.body}</div>
+          {isAdmin(user.role) && (
+            <div className="row">
+              <button className="secondary" onClick={() => setTextForm({ ...oath, restricted: !!oath.restricted })}>Edit oath</button>
+              <button className="danger" onClick={async () => { if (confirm(`Delete ${oath.title}?`)) { await api.del(`/api/oaths/texts/${oath.id}`); load(); } }}>Delete oath</button>
+            </div>
+          )}
         </div>
       ))}
+      {textForm && (
+        <form className="panel stack" onSubmit={async (e) => {
+          e.preventDefault();
+          if (textForm.id) await api.put(`/api/oaths/texts/${textForm.id}`, textForm);
+          else await api.post('/api/oaths/texts', textForm);
+          setTextForm(null);
+          load();
+        }}>
+          <h2>{textForm.id ? 'Edit official oath' : 'New official oath'}</h2>
+          <Field label="Numeral"><input value={textForm.numeral} onChange={(e) => setTextForm({ ...textForm, numeral: e.target.value })} /></Field>
+          <Field label="Title"><input value={textForm.title} onChange={(e) => setTextForm({ ...textForm, title: e.target.value })} /></Field>
+          <Field label="Oath text"><textarea value={textForm.oath_text || textForm.body || ''} onChange={(e) => setTextForm({ ...textForm, oath_text: e.target.value, body: e.target.value })} /></Field>
+          <label className="row"><input type="checkbox" checked={!!textForm.restricted} onChange={(e) => setTextForm({ ...textForm, restricted: e.target.checked })} /> Restricted</label>
+          <div className="row"><button type="submit">Save oath</button><button type="button" className="secondary" onClick={() => setTextForm(null)}>Cancel</button></div>
+        </form>
+      )}
       {(isAdmin(user.role) || user.role === 'steward') && (
         <form className="panel grid cards" onSubmit={async (e) => { e.preventDefault(); await api.post('/api/oaths', form); load(); }}>
           <Field label="Sworn by"><input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} /></Field>
@@ -655,7 +685,7 @@ function Oaths({ user }) {
       )}
       <div className="panel">
         <h2>Who has sworn</h2>
-        {data.oaths.map((o) => <div key={o.id}>{o.sworn_on} · {o.name} · {o.oath_type} · witness {o.witness || '—'}</div>)}
+        {data.oaths.map((o) => <div key={o.id} className="row" style={{ justifyContent: 'space-between' }}><span>{o.sworn_on} · {o.name} · {o.oath_type} · witness {o.witness || '—'}</span>{isAdmin(user.role) && <button className="danger" onClick={async () => { await api.del(`/api/oaths/${o.id}`); load(); }}>Remove</button>}</div>)}
         {!data.oaths.length && <Empty>No sworn oaths have been logged yet.</Empty>}
       </div>
     </div>
@@ -665,6 +695,7 @@ function Oaths({ user }) {
 function Medals({ user }) {
   const [data, setData] = useState(null);
   const [form, setForm] = useState({ medal_id: '', person_id: '', awarded_on: '', rank_at_award: '', reason: '', clasp: '', posthumous: false });
+  const [medalForm, setMedalForm] = useState(null);
   async function load() { setData(await api.get('/api/medals')); }
   useEffect(() => { load(); }, []);
   if (!data) return <p>Opening the Roll of Honours…</p>;
@@ -681,6 +712,23 @@ function Medals({ user }) {
   return (
     <div className="stack">
       <h1>Honours, Decorations & Awards</h1>
+      {isAdmin(user.role) && <button className="secondary" onClick={() => setMedalForm({ name: '', description: '', class_name: 'Decorations', grade: '', rank_order: 0 })}>Add honour / medal</button>}
+      {medalForm && (
+        <form className="panel stack" onSubmit={async (e) => {
+          e.preventDefault();
+          if (medalForm.id) await api.put(`/api/medals/${medalForm.id}`, medalForm);
+          else await api.post('/api/medals', medalForm);
+          setMedalForm(null);
+          load();
+        }}>
+          <h2>{medalForm.id ? 'Edit honour' : 'New honour'}</h2>
+          <Field label="Name"><input value={medalForm.name} onChange={(e) => setMedalForm({ ...medalForm, name: e.target.value })} /></Field>
+          <Field label="Class"><input value={medalForm.class_name || ''} onChange={(e) => setMedalForm({ ...medalForm, class_name: e.target.value })} /></Field>
+          <Field label="Grade"><input value={medalForm.grade || ''} onChange={(e) => setMedalForm({ ...medalForm, grade: e.target.value })} /></Field>
+          <Field label="Description"><textarea value={medalForm.description || ''} onChange={(e) => setMedalForm({ ...medalForm, description: e.target.value })} /></Field>
+          <div className="row"><button type="submit">Save honour</button><button type="button" className="secondary" onClick={() => setMedalForm(null)}>Cancel</button></div>
+        </form>
+      )}
       {classes.map((cls) => (
         <div className="panel" key={cls}>
           <h2>{cls}</h2>
@@ -689,6 +737,12 @@ function Medals({ user }) {
               <strong>{m.base}</strong>
               {m.grades.length ? <div className="row">{m.grades.map((g) => <span className="badge" key={g}>{g}</span>)}</div> : null}
               <div className="legal-body">{m.description}</div>
+              {isAdmin(user.role) && data.medals.filter((medal) => (medal.grade ? medal.name.replace(` — ${medal.grade}`, '') : medal.name) === m.base && medal.class_name === cls).map((medal) => (
+                <div className="row" key={medal.id}>
+                  <button className="secondary" onClick={() => setMedalForm({ ...medal })}>Edit {medal.name}</button>
+                  <button className="danger" onClick={async () => { if (confirm(`Delete ${medal.name}?`)) { await api.del(`/api/medals/${medal.id}`); load(); } }}>Delete</button>
+                </div>
+              ))}
             </div>
           ))}
         </div>
@@ -707,7 +761,7 @@ function Medals({ user }) {
       )}
       <div className="panel">
         <h2>Awards log</h2>
-        {data.awards.map((a) => <div key={a.id}>{a.awarded_on} · {a.person_name} · {a.medal_name} · {a.reason}</div>)}
+        {data.awards.map((a) => <div key={a.id} className="row" style={{ justifyContent: 'space-between' }}><span>{a.awarded_on} · {a.person_name} · {a.medal_name} · {a.reason}</span>{isAdmin(user.role) && <button className="danger" onClick={async () => { await api.del(`/api/medals/awards/${a.id}`); load(); }}>Remove</button>}</div>)}
         {!data.awards.length && <Empty>No decorations have been bestowed yet.</Empty>}
       </div>
     </div>
@@ -824,6 +878,7 @@ function Admin() {
   return (
     <div className="stack">
       <h1>Admin & Invites</h1>
+      <SiteAdmin />
       <form className="panel grid cards" onSubmit={async (e) => { e.preventDefault(); await api.post('/api/admin/users', userForm); load(); }}>
         <Field label="Username"><input value={userForm.username} onChange={(e) => setUserForm({ ...userForm, username: e.target.value })} /></Field>
         <Field label="Password"><input value={userForm.password} onChange={(e) => setUserForm({ ...userForm, password: e.target.value })} /></Field>
@@ -891,8 +946,8 @@ export default function App() {
         <Route path="/wages" element={isStewardPlus(user.role) ? <Wages user={user} /> : <Navigate to="/" />} />
         <Route path="/materials" element={isCourtPlus(user.role) ? <Materials user={user} /> : <Navigate to="/" />} />
         <Route path="/trade" element={isCourtPlus(user.role) ? <Trade user={user} /> : <Navigate to="/" />} />
-        <Route path="/laws" element={<Lawbook />} />
-        <Route path="/guard" element={<GuardCodex />} />
+        <Route path="/laws" element={<Lawbook user={user} />} />
+        <Route path="/guard" element={<GuardCodex user={user} />} />
         <Route path="/honours" element={<Medals user={user} />} />
         <Route path="/permissions" element={<Permissions user={user} />} />
         <Route path="/oaths" element={<Oaths user={user} />} />
@@ -900,6 +955,7 @@ export default function App() {
         <Route path="/notices" element={<Notices user={user} />} />
         <Route path="/audit" element={isAdmin(user.role) ? <Audit /> : <Navigate to="/" />} />
         <Route path="/admin" element={isAdmin(user.role) ? <Admin /> : <Navigate to="/" />} />
+        <Route path="/settings" element={isAdmin(user.role) ? <div className="stack"><h1>Site & Chancery Customization</h1><SiteAdmin /></div> : <Navigate to="/" />} />
         <Route path="/account" element={<Account />} />
       </Routes>
     </Shell>

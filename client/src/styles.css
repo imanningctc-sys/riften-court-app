@@ -172,6 +172,12 @@ th { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; colo
 .lightbox-stage img { max-width: none; transform-origin: center center; box-shadow: 0 0 0 8px #efe4cc; }
 
 .notice { border-left: 4px solid var(--gold); padding-left: 0.7rem; }
+.roster-tier h2 { margin-bottom: 0.15rem; }
+.roster-subtitle { font-family: var(--serif); font-style: italic; color: var(--muted); margin: 0 0 0.8rem; }
+.roster-office { padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+.roster-office:last-child { border-bottom: 0; }
+.roster-holders { font-family: var(--serif); font-size: 1.12rem; margin-top: 0.15rem; }
+.roster-note { font-style: italic; }
 .error { color: var(--ember); font-weight: 700; }
 .ok { color: var(--ok); }
 

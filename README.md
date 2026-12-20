@@ -2,6 +2,8 @@
 
 Multi-user chancery for the Hold of the Rift: holdings, court roster, treasury, lawbook, Guard Codex, oaths, honours, letters, and notices.
 
+Jarl, Head Steward, and Admin roles can customize court tiers, offices, holders, Guard Ranks, chancery identity, custom notices, Lawbook articles, Guard Codex sections, oaths, and honours from the UI.
+
 ## Run locally
 
 ```bash

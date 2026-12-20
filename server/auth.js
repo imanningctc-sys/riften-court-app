@@ -1,5 +1,5 @@
 import session from 'express-session';
-import { db, getSessionSecret } from './db.js';
+import { db, getSessionSecret } from './store.js';
 
 class SqliteSessionStore extends session.Store {
   constructor() {

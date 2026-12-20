@@ -10,6 +10,12 @@ import { fileURLToPath } from 'node:url';
 import {
   db, seedIfEmpty, publicUser, audit, nowIso, UPLOAD_DIR, ROOT,
 } from './db.js';
+import {
+  rosterPayload, peoplePayload, flattenOffices, listCustomSections, getSiteSettings,
+  createTier, updateTier, moveTier, deleteTier,
+  createPosition, updatePosition, movePosition, deletePosition,
+  updateSiteSettings, createCustomSection, updateCustomSection, moveCustomSection, deleteCustomSection,
+} from './roster.js';
 import { sessionMiddleware, loadUser, requireAuth, requireCheck } from './auth.js';
 import {
   ROLES, ROLE_LABELS, PERMISSION_MATRIX, isAdmin, isStewardPlus, isCourtPlus,
@@ -178,6 +184,8 @@ app.get('/api/dashboard', requireAuth, (req, res) => {
     laws: db.prepare('SELECT COUNT(*) AS n FROM legal_sections').get().n,
   };
   res.json({
+    settings: getSiteSettings(),
+    custom_sections: listCustomSections('dashboard'),
     counts,
     treasury: isStewardPlus(role) ? {
       recurring_rent: recurringRent,
@@ -323,107 +331,144 @@ app.get('/api/safes', requireAuth, requireCheck((role) => isCourtPlus(role)), (_
   res.json({ safes });
 });
 
-function rosterPayload(role) {
-  const offices = db.prepare('SELECT * FROM offices ORDER BY sort_order, id').all();
-  const holders = db.prepare(`
-    SELECT oh.*, p.name AS person_name, p.notes AS person_notes
-    FROM office_holders oh JOIN people p ON p.id = oh.person_id
-  `).all();
-  const medals = db.prepare(`
-    SELECT ma.*, m.name AS medal_name, m.description AS medal_description
-    FROM medal_awards ma JOIN medals m ON m.id = ma.medal_id
-  `).all();
-  return offices
-    .filter((office) => role !== 'guard' || office.public_visible)
-    .map((office) => ({
-      ...office,
-      vacant: !!office.vacant,
-      unofficial: !!office.unofficial,
-      holders: holders.filter((h) => h.office_id === office.id).map((h) => ({
-        ...h,
-        notes: role === 'guard' ? '' : h.notes,
-        medals: medals.filter((m) => m.person_id === h.person_id),
-      })),
-      notes: role === 'guard' ? '' : office.notes,
-    }));
-}
+app.get('/api/site', (_req, res) => {
+  res.json({ settings: getSiteSettings() });
+});
+
+app.get('/api/site-settings', requireAuth, (_req, res) => {
+  res.json({ settings: getSiteSettings(), sections: listCustomSections() });
+});
+
+app.put('/api/site-settings', requireAuth, requireAdmin, (req, res) => {
+  const settings = updateSiteSettings(req.body || {});
+  audit(req.user, 'update', 'site', 'Updated chancery identity and site settings');
+  res.json({ settings });
+});
+
+app.get('/api/custom-sections', requireAuth, (req, res) => {
+  res.json({ sections: listCustomSections(clean(req.query.placement) || undefined) });
+});
+
+app.post('/api/custom-sections', requireAuth, requireAdmin, (req, res) => {
+  if (!clean(req.body.title)) return res.status(400).json({ error: 'Section title is required' });
+  const section = createCustomSection(req.body);
+  audit(req.user, 'create', 'site', `Added custom section ${section.title}`, section.id);
+  res.json({ section });
+});
+
+app.put('/api/custom-sections/:id', requireAuth, requireAdmin, (req, res) => {
+  const section = updateCustomSection(req.params.id, req.body || {});
+  if (!section) return res.status(404).json({ error: 'Custom section not found' });
+  audit(req.user, 'update', 'site', `Updated custom section ${section.title}`, section.id);
+  res.json({ section });
+});
+
+app.post('/api/custom-sections/:id/reorder', requireAuth, requireAdmin, (req, res) => {
+  const section = moveCustomSection(req.params.id, clean(req.body.direction) || 'down');
+  if (!section) return res.status(404).json({ error: 'Custom section not found' });
+  audit(req.user, 'reorder', 'site', `Reordered custom section ${section.title}`, section.id);
+  res.json({ section });
+});
+
+app.delete('/api/custom-sections/:id', requireAuth, requireAdmin, (req, res) => {
+  const section = deleteCustomSection(req.params.id);
+  if (!section) return res.status(404).json({ error: 'Custom section not found' });
+  audit(req.user, 'delete', 'site', `Removed custom section ${section.title}`, section.id);
+  res.json({ ok: true });
+});
 
 app.get('/api/roster', requireAuth, (req, res) => {
-  const people = db.prepare('SELECT * FROM people ORDER BY name').all().map((person) => ({
-    ...person,
-    titles: db.prepare(`
-      SELECT o.title, o.tier_name FROM office_holders oh JOIN offices o ON o.id = oh.office_id WHERE oh.person_id = ?
-    `).all(person.id),
-    medals: db.prepare(`
-      SELECT ma.*, m.name AS medal_name FROM medal_awards ma JOIN medals m ON m.id = ma.medal_id WHERE ma.person_id = ?
-    `).all(person.id),
-  }));
-  res.json({ offices: rosterPayload(req.user.role), people: req.user.role === 'guard' ? people.map((p) => ({ id: p.id, name: p.name, titles: p.titles, medals: p.medals })) : people });
+  const tiers = rosterPayload();
+  res.json({
+    tiers,
+    offices: flattenOffices(tiers),
+    people: peoplePayload(req.user.role),
+    custom_sections: listCustomSections('roster'),
+    settings: getSiteSettings(),
+  });
 });
 
-app.post('/api/roster/offices', requireAuth, requireAdmin, (req, res) => {
-  const info = db.prepare(`
-    INSERT INTO offices (tier, tier_name, title, sort_order, vacant, unofficial, public_visible, notes)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-  `).run(
-    asInt(req.body.tier, 5), clean(req.body.tier_name) || 'V. The Guard', clean(req.body.title),
-    asInt(req.body.sort_order, 99), req.body.vacant ? 1 : 0, req.body.unofficial ? 1 : 0,
-    req.body.public_visible === false ? 0 : 1, clean(req.body.notes),
-  );
-  audit(req.user, 'create', 'roster', `Added office ${clean(req.body.title)}`, info.lastInsertRowid);
-  res.json({ id: info.lastInsertRowid });
+app.post('/api/roster/tiers', requireAuth, requireAdmin, (req, res) => {
+  if (!clean(req.body.title)) return res.status(400).json({ error: 'Tier title is required' });
+  const tier = createTier(req.body);
+  audit(req.user, 'create', 'roster', `Added court tier ${tier.numeral}. ${tier.title}`, tier.id);
+  res.json({ tier });
 });
 
-app.put('/api/roster/offices/:id', requireAuth, requireAdmin, (req, res) => {
-  db.prepare(`
-    UPDATE offices SET tier=?, tier_name=?, title=?, sort_order=?, vacant=?, unofficial=?, public_visible=?, notes=? WHERE id=?
-  `).run(
-    asInt(req.body.tier, 5), clean(req.body.tier_name), clean(req.body.title), asInt(req.body.sort_order, 99),
-    req.body.vacant ? 1 : 0, req.body.unofficial ? 1 : 0, req.body.public_visible === false ? 0 : 1,
-    clean(req.body.notes), req.params.id,
-  );
-  audit(req.user, 'update', 'roster', `Updated office ${clean(req.body.title)}`, req.params.id);
+app.put('/api/roster/tiers/:id', requireAuth, requireAdmin, (req, res) => {
+  const tier = updateTier(req.params.id, req.body || {});
+  if (!tier) return res.status(404).json({ error: 'Tier not found' });
+  audit(req.user, 'update', 'roster', `Updated court tier ${tier.numeral}. ${tier.title}`, tier.id);
+  res.json({ tier });
+});
+
+app.post('/api/roster/tiers/:id/reorder', requireAuth, requireAdmin, (req, res) => {
+  const tier = moveTier(req.params.id, clean(req.body.direction) || 'down');
+  if (!tier) return res.status(404).json({ error: 'Tier not found' });
+  audit(req.user, 'reorder', 'roster', `Moved court tier ${tier.numeral}. ${tier.title} ${clean(req.body.direction) || 'down'}`, tier.id);
+  res.json({ tier });
+});
+
+app.delete('/api/roster/tiers/:id', requireAuth, requireAdmin, (req, res) => {
+  const result = deleteTier(req.params.id, {
+    reassign_to_tier_id: req.body?.reassign_to_tier_id || req.query.reassign_to_tier_id,
+    remove_positions: req.body?.remove_positions || req.query.remove_positions === '1',
+  });
+  if (!result.ok) return res.status(result.status || 400).json({ error: result.error });
+  audit(req.user, 'delete', 'roster', `Removed court tier ${result.tier.numeral}. ${result.tier.title}`, result.tier.id);
   res.json({ ok: true });
 });
 
-app.delete('/api/roster/offices/:id', requireAuth, requireAdmin, (req, res) => {
-  db.prepare('DELETE FROM offices WHERE id = ?').run(req.params.id);
-  audit(req.user, 'delete', 'roster', `Removed office #${req.params.id}`, req.params.id);
+app.post('/api/roster/positions', requireAuth, requireAdmin, (req, res) => {
+  if (!clean(req.body.title)) return res.status(400).json({ error: 'Position title is required' });
+  const result = createPosition(req.body);
+  if (result.error) return res.status(result.status || 400).json({ error: result.error });
+  audit(req.user, 'create', 'roster', `Added court position ${result.position.title}`, result.position.id);
+  res.json(result);
+});
+
+app.put('/api/roster/positions/:id', requireAuth, requireAdmin, (req, res) => {
+  const result = updatePosition(req.params.id, req.body || {});
+  if (result.error) return res.status(result.status || 400).json({ error: result.error });
+  audit(req.user, 'update', 'roster', `Updated court position ${result.position.title}`, result.position.id);
+  res.json(result);
+});
+
+app.post('/api/roster/positions/:id/reorder', requireAuth, requireAdmin, (req, res) => {
+  const result = movePosition(req.params.id, req.body || {});
+  if (result.error) return res.status(result.status || 400).json({ error: result.error });
+  audit(req.user, 'reorder', 'roster', `Moved court position ${result.position.title}`, result.position.id);
+  res.json(result);
+});
+
+app.delete('/api/roster/positions/:id', requireAuth, requireAdmin, (req, res) => {
+  const result = deletePosition(req.params.id);
+  if (result.error) return res.status(result.status || 400).json({ error: result.error });
+  audit(req.user, 'delete', 'roster', `Removed court position ${result.position.title}`, result.position.id);
   res.json({ ok: true });
 });
 
-app.post('/api/roster/holders', requireAuth, requireAdmin, (req, res) => {
-  const name = clean(req.body.person_name);
-  if (!name) return res.status(400).json({ error: 'Character name is required' });
-  let person = db.prepare('SELECT * FROM people WHERE name = ?').get(name);
-  if (!person) {
-    const info = db.prepare('INSERT INTO people (name, notes) VALUES (?, ?)').run(name, clean(req.body.person_notes));
-    person = db.prepare('SELECT * FROM people WHERE id = ?').get(info.lastInsertRowid);
-  }
-  db.prepare('INSERT OR IGNORE INTO office_holders (office_id, person_id, notes) VALUES (?, ?, ?)')
-    .run(asInt(req.body.office_id), person.id, clean(req.body.notes));
-  db.prepare('UPDATE offices SET vacant = 0 WHERE id = ?').run(asInt(req.body.office_id));
-  audit(req.user, 'assign', 'roster', `Assigned ${name} to office #${req.body.office_id}`, person.id);
-  res.json({ person });
-});
-
-app.delete('/api/roster/holders/:id', requireAuth, requireAdmin, (req, res) => {
-  const holder = db.prepare('SELECT * FROM office_holders WHERE id = ?').get(req.params.id);
-  if (!holder) return res.status(404).json({ error: 'Assignment not found' });
-  db.prepare('DELETE FROM office_holders WHERE id = ?').run(holder.id);
-  const remaining = db.prepare('SELECT COUNT(*) AS n FROM office_holders WHERE office_id = ?').get(holder.office_id).n;
-  if (!remaining) db.prepare('UPDATE offices SET vacant = 1 WHERE id = ?').run(holder.office_id);
-  audit(req.user, 'unassign', 'roster', `Removed holder from office #${holder.office_id}`, holder.id);
-  res.json({ ok: true });
+app.put('/api/people/:id', requireAuth, requireAdmin, (req, res) => {
+  const person = db.prepare('SELECT * FROM people WHERE id = ?').get(req.params.id);
+  if (!person) return res.status(404).json({ error: 'Person not found' });
+  db.prepare('UPDATE people SET name=?, notes=?, active=? WHERE id=?')
+    .run(clean(req.body.name) || person.name, clean(req.body.notes), req.body.active === false ? 0 : 1, person.id);
+  audit(req.user, 'update', 'roster', `Updated court member ${clean(req.body.name) || person.name}`, person.id);
+  res.json({ person: db.prepare('SELECT * FROM people WHERE id = ?').get(person.id) });
 });
 
 app.get('/api/wages', requireAuth, requireCheck((role) => isStewardPlus(role)), (_req, res) => {
   const wages = db.prepare(`
-    SELECT w.*, o.title AS office_title, o.tier_name, p.name AS person_name
+    SELECT w.*,
+      COALESCE(cp.title, o.title) AS office_title,
+      COALESCE(ct.numeral || '. ' || ct.title, o.tier_name) AS tier_name,
+      p.name AS person_name
     FROM wages w
+    LEFT JOIN court_positions cp ON cp.id = w.position_id
+    LEFT JOIN court_tiers ct ON ct.id = cp.tier_id
     LEFT JOIN offices o ON o.id = w.office_id
     LEFT JOIN people p ON p.id = w.person_id
-    ORDER BY o.sort_order, p.name
+    ORDER BY COALESCE(ct.sort_order, o.tier, 99), COALESCE(cp.sort_order, o.sort_order, 99), p.name
   `).all();
   const payouts = db.prepare('SELECT * FROM payroll_payouts ORDER BY paid_on DESC, id DESC LIMIT 100').all();
   res.json({ wages, payouts });
@@ -431,8 +476,11 @@ app.get('/api/wages', requireAuth, requireCheck((role) => isStewardPlus(role)), 
 
 app.get('/api/wages/export.csv', requireAuth, requireCheck((role) => isStewardPlus(role)), (_req, res) => {
   const rows = db.prepare(`
-    SELECT w.*, o.title AS office_title, p.name AS person_name
-    FROM wages w LEFT JOIN offices o ON o.id = w.office_id LEFT JOIN people p ON p.id = w.person_id
+    SELECT w.*, COALESCE(cp.title, o.title) AS office_title, p.name AS person_name
+    FROM wages w
+    LEFT JOIN court_positions cp ON cp.id = w.position_id
+    LEFT JOIN offices o ON o.id = w.office_id
+    LEFT JOIN people p ON p.id = w.person_id
   `).all();
   sendCsv(res, 'riften-wages.csv', toCsv(rows, [
     { key: 'person_name', label: 'Name' }, { key: 'office_title', label: 'Office' },
@@ -451,8 +499,11 @@ app.put('/api/wages/:id', requireAuth, requireAdmin, (req, res) => {
 
 app.post('/api/wages/:id/payout', requireAuth, requireAdmin, (req, res) => {
   const wage = db.prepare(`
-    SELECT w.*, o.title AS office_title, p.name AS person_name
-    FROM wages w LEFT JOIN offices o ON o.id = w.office_id LEFT JOIN people p ON p.id = w.person_id
+    SELECT w.*, COALESCE(cp.title, o.title) AS office_title, p.name AS person_name
+    FROM wages w
+    LEFT JOIN court_positions cp ON cp.id = w.position_id
+    LEFT JOIN offices o ON o.id = w.office_id
+    LEFT JOIN people p ON p.id = w.person_id
     WHERE w.id = ?
   `).get(req.params.id);
   if (!wage) return res.status(404).json({ error: 'Wage record not found' });
@@ -590,6 +641,65 @@ app.get('/api/laws/sections/:id', requireAuth, (req, res) => {
   res.json({ section });
 });
 
+app.post('/api/laws/codes/:slug/sections', requireAuth, requireAdmin, (req, res) => {
+  const code = db.prepare('SELECT * FROM legal_codes WHERE slug = ?').get(req.params.slug);
+  if (!code) return res.status(404).json({ error: 'Code not found' });
+  if (!clean(req.body.title)) return res.status(400).json({ error: 'Article title is required' });
+  const max = db.prepare('SELECT COALESCE(MAX(sort_order), 0) AS n FROM legal_sections WHERE code_id = ?').get(code.id).n;
+  const title = clean(req.body.title);
+  const body = clean(req.body.body);
+  const article = clean(req.body.article);
+  const info = db.prepare(`
+    INSERT INTO legal_sections (code_id, parent_id, article, section_number, title, body, category, classification, sort_order, search_text)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `).run(
+    code.id,
+    req.body.parent_id || null,
+    article,
+    clean(req.body.section_number),
+    title,
+    body,
+    clean(req.body.category) || 'General',
+    clean(req.body.classification),
+    asInt(req.body.sort_order, max + 1),
+    `${article} ${title} ${body}`.trim(),
+  );
+  audit(req.user, 'create', 'laws', `Added Lawbook article ${title}`, info.lastInsertRowid);
+  res.json({ id: info.lastInsertRowid });
+});
+
+app.put('/api/laws/sections/:id', requireAuth, requireAdmin, (req, res) => {
+  const section = db.prepare('SELECT * FROM legal_sections WHERE id = ?').get(req.params.id);
+  if (!section) return res.status(404).json({ error: 'Section not found' });
+  const title = clean(req.body.title) || section.title;
+  const body = req.body.body == null ? section.body : clean(req.body.body);
+  const article = req.body.article == null ? section.article : clean(req.body.article);
+  db.prepare(`
+    UPDATE legal_sections SET article=?, section_number=?, title=?, body=?, category=?, classification=?, sort_order=?, search_text=?
+    WHERE id=?
+  `).run(
+    article,
+    req.body.section_number == null ? section.section_number : clean(req.body.section_number),
+    title,
+    body,
+    clean(req.body.category) || section.category,
+    req.body.classification == null ? section.classification : clean(req.body.classification),
+    req.body.sort_order == null ? section.sort_order : asInt(req.body.sort_order, section.sort_order),
+    `${article} ${title} ${body}`.trim(),
+    section.id,
+  );
+  audit(req.user, 'update', 'laws', `Updated Lawbook article ${title}`, section.id);
+  res.json({ ok: true });
+});
+
+app.delete('/api/laws/sections/:id', requireAuth, requireAdmin, (req, res) => {
+  const section = db.prepare('SELECT * FROM legal_sections WHERE id = ?').get(req.params.id);
+  if (!section) return res.status(404).json({ error: 'Section not found' });
+  db.prepare('DELETE FROM legal_sections WHERE id = ?').run(section.id);
+  audit(req.user, 'delete', 'laws', `Removed Lawbook article ${section.title}`, section.id);
+  res.json({ ok: true });
+});
+
 app.post('/api/laws/decrees', requireAuth, requireAdmin, (req, res) => {
   const ts = nowIso();
   const info = db.prepare(`
@@ -677,9 +787,70 @@ app.post('/api/oaths', requireAuth, requireCheck((role) => isAdmin(role) || role
   res.json({ id: info.lastInsertRowid });
 });
 
+app.put('/api/oaths/:id', requireAuth, requireAdmin, (req, res) => {
+  const oath = db.prepare('SELECT * FROM oaths WHERE id = ?').get(req.params.id);
+  if (!oath) return res.status(404).json({ error: 'Oath record not found' });
+  db.prepare(`
+    UPDATE oaths SET name=?, oath_type=?, sworn_on=?, witness=?, notes=?, oath_text_id=?, visibility=? WHERE id=?
+  `).run(
+    clean(req.body.name) || oath.name,
+    clean(req.body.oath_type) || oath.oath_type,
+    clean(req.body.sworn_on),
+    clean(req.body.witness),
+    clean(req.body.notes),
+    req.body.oath_text_id || oath.oath_text_id,
+    clean(req.body.visibility) || oath.visibility,
+    oath.id,
+  );
+  audit(req.user, 'update', 'oaths', `Updated sworn oath for ${clean(req.body.name) || oath.name}`, oath.id);
+  res.json({ ok: true });
+});
+
 app.delete('/api/oaths/:id', requireAuth, requireAdmin, (req, res) => {
   db.prepare('DELETE FROM oaths WHERE id = ?').run(req.params.id);
   audit(req.user, 'delete', 'oaths', `Removed oath #${req.params.id}`, req.params.id);
+  res.json({ ok: true });
+});
+
+app.post('/api/oaths/texts', requireAuth, requireAdmin, (req, res) => {
+  if (!clean(req.body.title)) return res.status(400).json({ error: 'Oath title is required' });
+  const slug = clean(req.body.slug) || clean(req.body.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const max = db.prepare('SELECT COALESCE(MAX(sort_order), 0) AS n FROM oath_texts').get().n;
+  try {
+    const info = db.prepare(`
+      INSERT INTO oath_texts (slug, numeral, title, body, oath_text, restricted, sort_order)
+      VALUES (?, ?, ?, ?, ?, ?, ?)
+    `).run(slug, clean(req.body.numeral), clean(req.body.title), clean(req.body.body), clean(req.body.oath_text) || clean(req.body.body), req.body.restricted ? 1 : 0, asInt(req.body.sort_order, max + 1));
+    audit(req.user, 'create', 'oaths', `Added official oath ${clean(req.body.title)}`, info.lastInsertRowid);
+    res.json({ id: info.lastInsertRowid });
+  } catch {
+    res.status(400).json({ error: 'That oath slug is already in use' });
+  }
+});
+
+app.put('/api/oaths/texts/:id', requireAuth, requireAdmin, (req, res) => {
+  const text = db.prepare('SELECT * FROM oath_texts WHERE id = ?').get(req.params.id);
+  if (!text) return res.status(404).json({ error: 'Official oath not found' });
+  db.prepare(`
+    UPDATE oath_texts SET numeral=?, title=?, body=?, oath_text=?, restricted=?, sort_order=? WHERE id=?
+  `).run(
+    req.body.numeral == null ? text.numeral : clean(req.body.numeral),
+    clean(req.body.title) || text.title,
+    req.body.body == null ? text.body : clean(req.body.body),
+    req.body.oath_text == null ? text.oath_text : clean(req.body.oath_text),
+    req.body.restricted == null ? text.restricted : (req.body.restricted ? 1 : 0),
+    req.body.sort_order == null ? text.sort_order : asInt(req.body.sort_order, text.sort_order),
+    text.id,
+  );
+  audit(req.user, 'update', 'oaths', `Updated official oath ${clean(req.body.title) || text.title}`, text.id);
+  res.json({ ok: true });
+});
+
+app.delete('/api/oaths/texts/:id', requireAuth, requireAdmin, (req, res) => {
+  const text = db.prepare('SELECT * FROM oath_texts WHERE id = ?').get(req.params.id);
+  if (!text) return res.status(404).json({ error: 'Official oath not found' });
+  db.prepare('DELETE FROM oath_texts WHERE id = ?').run(text.id);
+  audit(req.user, 'delete', 'oaths', `Removed official oath ${text.title}`, text.id);
   res.json({ ok: true });
 });
 
@@ -690,6 +861,50 @@ app.get('/api/guard-codex', requireAuth, (_req, res) => {
 
 app.get('/api/guard-codex/search', requireAuth, (req, res) => {
   res.json({ results: searchGuardCodex(db, req.query.q, clean(req.query.doc)) });
+});
+
+app.post('/api/guard-codex/:slug/sections', requireAuth, requireAdmin, (req, res) => {
+  const document = db.prepare('SELECT * FROM guard_codex WHERE slug = ?').get(req.params.slug);
+  if (!document) return res.status(404).json({ error: 'Guard Codex chapter not found' });
+  if (!clean(req.body.title)) return res.status(400).json({ error: 'Section title is required' });
+  const max = db.prepare('SELECT COALESCE(MAX(sort_order), 0) AS n FROM guard_codex_sections WHERE doc_id = ?').get(document.id).n;
+  const title = clean(req.body.title);
+  const body = clean(req.body.body);
+  const info = db.prepare(`
+    INSERT INTO guard_codex_sections (doc_id, article, section_number, title, body, sort_order, search_text)
+    VALUES (?, ?, ?, ?, ?, ?, ?)
+  `).run(document.id, clean(req.body.article), clean(req.body.section_number), title, body, asInt(req.body.sort_order, max + 1), `${title} ${body}`.trim());
+  db.prepare('UPDATE guard_codex SET updated_at = ? WHERE id = ?').run(nowIso(), document.id);
+  audit(req.user, 'create', 'guard_codex', `Added Guard Codex section ${title}`, info.lastInsertRowid);
+  res.json({ id: info.lastInsertRowid });
+});
+
+app.put('/api/guard-codex/sections/:id', requireAuth, requireAdmin, (req, res) => {
+  const section = db.prepare('SELECT * FROM guard_codex_sections WHERE id = ?').get(req.params.id);
+  if (!section) return res.status(404).json({ error: 'Guard Codex section not found' });
+  const title = clean(req.body.title) || section.title;
+  const body = req.body.body == null ? section.body : clean(req.body.body);
+  db.prepare(`
+    UPDATE guard_codex_sections SET article=?, section_number=?, title=?, body=?, sort_order=?, search_text=? WHERE id=?
+  `).run(
+    req.body.article == null ? section.article : clean(req.body.article),
+    req.body.section_number == null ? section.section_number : clean(req.body.section_number),
+    title,
+    body,
+    req.body.sort_order == null ? section.sort_order : asInt(req.body.sort_order, section.sort_order),
+    `${title} ${body}`.trim(),
+    section.id,
+  );
+  audit(req.user, 'update', 'guard_codex', `Updated Guard Codex section ${title}`, section.id);
+  res.json({ ok: true });
+});
+
+app.delete('/api/guard-codex/sections/:id', requireAuth, requireAdmin, (req, res) => {
+  const section = db.prepare('SELECT * FROM guard_codex_sections WHERE id = ?').get(req.params.id);
+  if (!section) return res.status(404).json({ error: 'Guard Codex section not found' });
+  db.prepare('DELETE FROM guard_codex_sections WHERE id = ?').run(section.id);
+  audit(req.user, 'delete', 'guard_codex', `Removed Guard Codex section ${section.title}`, section.id);
+  res.json({ ok: true });
 });
 
 app.get('/api/guard-codex/:slug', requireAuth, (req, res) => {
@@ -708,10 +923,27 @@ app.put('/api/guard-codex/:slug', requireAuth, requireAdmin, (req, res) => {
 });
 
 app.post('/api/medals', requireAuth, requireAdmin, (req, res) => {
-  const info = db.prepare('INSERT INTO medals (name, description, rank_order) VALUES (?, ?, ?)')
-    .run(clean(req.body.name), clean(req.body.description), asInt(req.body.rank_order));
+  const info = db.prepare('INSERT INTO medals (name, description, rank_order, class_name, grade) VALUES (?, ?, ?, ?, ?)')
+    .run(clean(req.body.name), clean(req.body.description), asInt(req.body.rank_order), clean(req.body.class_name), clean(req.body.grade));
   audit(req.user, 'create', 'medals', `Added medal ${clean(req.body.name)}`, info.lastInsertRowid);
   res.json({ id: info.lastInsertRowid });
+});
+
+app.put('/api/medals/:id', requireAuth, requireAdmin, (req, res) => {
+  const medal = db.prepare('SELECT * FROM medals WHERE id = ?').get(req.params.id);
+  if (!medal) return res.status(404).json({ error: 'Medal not found' });
+  db.prepare('UPDATE medals SET name=?, description=?, rank_order=?, class_name=?, grade=? WHERE id=?')
+    .run(clean(req.body.name) || medal.name, req.body.description == null ? medal.description : clean(req.body.description), req.body.rank_order == null ? medal.rank_order : asInt(req.body.rank_order), req.body.class_name == null ? medal.class_name : clean(req.body.class_name), req.body.grade == null ? medal.grade : clean(req.body.grade), medal.id);
+  audit(req.user, 'update', 'medals', `Updated medal ${clean(req.body.name) || medal.name}`, medal.id);
+  res.json({ ok: true });
+});
+
+app.delete('/api/medals/:id', requireAuth, requireAdmin, (req, res) => {
+  const medal = db.prepare('SELECT * FROM medals WHERE id = ?').get(req.params.id);
+  if (!medal) return res.status(404).json({ error: 'Medal not found' });
+  db.prepare('DELETE FROM medals WHERE id = ?').run(medal.id);
+  audit(req.user, 'delete', 'medals', `Removed medal ${medal.name}`, medal.id);
+  res.json({ ok: true });
 });
 
 app.get('/api/medals', requireAuth, (_req, res) => {
@@ -745,6 +977,36 @@ app.post('/api/medals/awards', requireAuth, requireAdmin, (req, res) => {
   );
   audit(req.user, 'award', 'medals', `Awarded medal #${req.body.medal_id} to person #${req.body.person_id}`, info.lastInsertRowid);
   res.json({ id: info.lastInsertRowid });
+});
+
+app.put('/api/medals/awards/:id', requireAuth, requireAdmin, (req, res) => {
+  const award = db.prepare('SELECT * FROM medal_awards WHERE id = ?').get(req.params.id);
+  if (!award) return res.status(404).json({ error: 'Award not found' });
+  db.prepare(`
+    UPDATE medal_awards SET medal_id=?, person_id=?, awarded_on=?, awarded_by=?, notes=?, rank_at_award=?, reason=?, posthumous=?, clasp=?
+    WHERE id=?
+  `).run(
+    req.body.medal_id == null ? award.medal_id : asInt(req.body.medal_id),
+    req.body.person_id == null ? award.person_id : asInt(req.body.person_id),
+    req.body.awarded_on == null ? award.awarded_on : clean(req.body.awarded_on),
+    req.body.awarded_by == null ? award.awarded_by : clean(req.body.awarded_by),
+    req.body.notes == null ? award.notes : clean(req.body.notes),
+    req.body.rank_at_award == null ? award.rank_at_award : clean(req.body.rank_at_award),
+    req.body.reason == null ? award.reason : clean(req.body.reason),
+    req.body.posthumous == null ? award.posthumous : (req.body.posthumous ? 1 : 0),
+    req.body.clasp == null ? award.clasp : clean(req.body.clasp),
+    award.id,
+  );
+  audit(req.user, 'update', 'medals', `Updated medal award #${award.id}`, award.id);
+  res.json({ ok: true });
+});
+
+app.delete('/api/medals/awards/:id', requireAuth, requireAdmin, (req, res) => {
+  const award = db.prepare('SELECT * FROM medal_awards WHERE id = ?').get(req.params.id);
+  if (!award) return res.status(404).json({ error: 'Award not found' });
+  db.prepare('DELETE FROM medal_awards WHERE id = ?').run(award.id);
+  audit(req.user, 'delete', 'medals', `Removed medal award #${award.id}`, award.id);
+  res.json({ ok: true });
 });
 
 app.get('/api/letters', requireAuth, (req, res) => {
