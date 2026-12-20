@@ -1,0 +1,688 @@
+________________
+
+
+
+
+
+
+________________
+
+
+
+
+Lex Imperii
+
+
+
+
+Imperial Law
+
+
+
+
+The Empire is Law, and the Law is Sacred.
+
+
+
+
+
+
+
+
+Written by Cassian Ursa
+
+Codified by Emperor Uriel Septim the First
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+________________
+
+
+Table of Contents
+Table of Contents        3
+Preamble        4
+Crimes        5
+Definitions        5
+Crimes against the Empire        6
+Crimes against Skyrim        8
+Crimes against the Legion        9
+Crimes against Nobility        11
+Crimes against the Citizen        12
+Crimes against Religion        14
+Crimes against Magnus        14
+Empire        16
+Imperial Hierarchy        16
+Knighthood        17
+Hierarchy        17
+Nobility        18
+Defining Nobility        18
+Hold’s Court System        19
+Moots        19
+Trials        21
+Death or Abdication of a Jarl        21
+Death or Abdication of a Count        21
+Imperial Edicts        22
+________________
+
+
+Preamble
+________________
+
+
+By the Grace of the Divines, beneath the everlasting covenant of the Dragonfires, and in the name of the Ruby Throne, let this Law be proclaimed.
+
+
+From the founding of the Empire beneath the banners of Alessia, through the conquests of Reman and the restoration of order under Tiber Septim, the provinces of Tamriel have endured by the strength of law, the sanctity of duty, and the unity of its peoples beneath a single Imperial authority. Though the ages have brought war, treachery, rebellion, and the decline of dynasties, the necessity of order remains unchanged.
+
+
+The Lex Imperii shall serve as the supreme codification of Imperial authority, establishing the principles by which the Empire governs, the rights and obligations of its subjects are defined, and justice is administered throughout its territories. It shall affirm the duties of the Crown, the authority of its appointed officials, the responsibilities of the nobility, and the protections afforded to all who live beneath the Imperial banner.
+The Lex Imperii shall hold supremacy over all laws enacted within Imperial territory. Holds may establish and enforce their own laws, provided such laws do not contradict Imperial statutes, treaties, or decrees. Matters not expressly governed by Imperial law shall remain under the lawful jurisdiction of the respective hold.
+Recognizing that Skyrim is a land of ancient customs, proud holds, and steadfast traditions, this Law shall seek to preserve the legitimate rights of its Jarls and people while maintaining their obligations to the greater Empire. Neither the traditions of the Nords nor the authority of the Emperor shall be disregarded without cause; rather, both shall be reconciled wherever possible in the pursuit of peace, stability, and the common good.
+
+
+Let no individual, regardless of station, lineage, wealth, or title, stand wholly beyond the reach of justice. Let no office be exercised without responsibility, no privilege exist without obligation, and no authority be wielded without lawful cause. The strong shall be restrained from the oppression of the weak, the innocent shall be afforded protection, and those who threaten the peace of the realm shall answer for their deeds before the proper authorities.
+
+
+In an age shadowed by civil strife, foreign interference, and the lingering scars of war, the preservation of Skyrim's peace and the stability of the Empire demand a common standard of law. The Lex Imperii shall therefore stand as a declaration of lawful governance, a safeguard against arbitrary rule, and a solemn reminder that the strength of the Empire rests not solely upon its legions or its throne, but upon the justice by which it governs.
+
+
+Thus, in the name of the Emperor, under the witness of the Divines, and for the preservation of the Imperial peace, the Lex Imperii is hereby established as the foundation of Imperial law and governance within the Empire and its provinces. 
+________________
+
+
+Crimes
+________________
+
+
+Definitions
+Banditry: 
+Organized unlawful activity by 3 or more individuals upon another individual(s) with the intention or committed action(s) of Civil Thievery, Unlawful Destructions, and/or Disruptions of Civil Harmony. Any criminal activity that is classified as meeting the definition of Banditry will escalate relevant charges to the Provincial level.
+
+
+Disrupt(ion): 
+Any act that unlawfully prevents an act or service that would have been successful had the intervening party been absent from interaction. Discretionary and relies on the best judgement of the authority or authorities present.
+
+
+Imperial Representative: 
+Individual(s) that are officers of the Imperial Legion at the rank of Tribune or higher, personal staff of the Imperial Governor, an agent of the Elder Council, or an agent of the Emperor. Imperial Representation is not to be inferred and is expressly denoted. To unlawfully claim Imperial Representative status is to violate Crimes Against the Empire: Impersonating an Official.
+
+
+Fines:
+A fine is a monetary punishment that may be imposed independently or alongside another criminal punishment.
+A fine is a charge that is in tandem with a punishment of a crime. The scope of pay is as follows;
+Petty, 100 Septims; Minor, 250 Septims; Serious, 500 Septims; Grave, 1,000 Septims.
+
+
+Accessory: 
+An individual who knowingly and intentionally assists in the commission of a crime shall be subject to the charges and punishments applicable to that offense.
+
+
+Self Defense:
+ The lawful use of reasonable and proportionate force to protect oneself, another individual, or one's property against an immediate and unlawful threat. Deadly force shall be justified only where reasonably necessary to prevent death, grievous bodily harm, or an immediate threat of comparable severity.
+
+
+Overlapping Offenses:
+
+
+Where a single criminal act satisfies multiple provisions of the Lex Imperii, the presiding authority shall determine the applicable charges. Lesser offenses that are necessarily included within a greater offense shall not receive separate punishment unless distinct criminal acts or additional victims are involved.
+________________
+
+
+Crimes against the Empire
+1. A: High Treason
+The act of conspiring, plotting, or taking action to overthrow the Empire, the Governor of Skyrim, or the High King — whether by open rebellion, unlawful seizure of Imperial authority, or by rendering aid to those who seek to bring the Empire to ruin. This includes sitting on the Emperor’s Throne in Castle Dour in Solitude.
+Punishment: Death.
+2. A: Treason
+The act of plotting or conspiring against the lawful rule of one's Jarl or hold’s government — whether by scheming for their removal, undermining their authority, or lending support to those who seek to usurp their seat by unlawful means. This includes sitting in the Jarl’s Throne in each of the nine holds.
+The lawful submission of grievances, presentation of evidence, or petition for a noble trial shall not constitute treason.
+Punishment: Death.
+3. A: Sedition
+The act of inciting or encouraging others to revolt or rebel against the provincial government, the hold's Jarl, or the established nobility — whether by speech, written word, or deliberate action intended to stir unrest.
+Punishment: Death.
+4a.A: Corruption
+The act of offering, soliciting, or accepting coin, goods, or favour in exchange for the abuse of an official position — perverting justice or granting undue advantage through the misuse of entrusted authority.
+Punishment: Confinement, forced labor, and a fine.
+4b. A: Corruption (Imperial)
+The act of offering, soliciting, or accepting coin, goods, or favour in exchange for the abuse of an official position in the Empire — perverting justice or granting undue advantage through the misuse of entrusted authority.
+Punishment: Death.
+5. A: Perjury
+The act of giving false testimony under oath before a court or tribunal, or of deliberately withholding material facts in a manner that corrupts the course of justice.
+Punishment: Confinement, forced labor, and a fine.
+6. A: Contempt
+The act of wilfully defying, disrupting, or dishonoring the proceedings of a lawful court — including refusal to comply with a lawful summons, use of force or intimidation against those assembled, defiance of a rendered judgment, or deliberate obstruction of justice not otherwise covered under Perjury or Escaping. Distinct from Sedition in that the defiance is directed at a judicial proceeding rather than the broader order of government.
+Punishment: Confinement, forced labor, and a fine.
+7. A: Rioting
+The act of participating in a violent assembly that causes harm to persons or damage to property — whether as instigator or willing participant in the mob's violence.
+Punishment: Confinement, forced labor, and a fine.
+
+
+8. A: Mutiny
+The act of taking up arms or conspiring against a person holding lawful authority — whether steward, captain, or appointed official — seeking to seize or destroy that authority by force.
+Punishment: Confinement, forced labor, and a fine.
+9. A: Espionage
+The act of infiltrating a hold, faction, or institution under false pretences, gaining the confidence of those within, so as to obtain privileged information and use it to the detriment or ruin of that body. Sanctioned espionage is that sanctioned by the Empire.
+Punishment: Death.
+10. A: Counterfeiting
+The act of forging Imperial currency, falsifying the seals of the Crown, or fabricating writs, charters, or other instruments of authority so as to deceive subjects and officers alike.
+Punishment: Confinement, forced labor, and a fine.
+11. A: Impersonating an Official
+The act of falsely claiming to hold a civil position of authority — such as a Jarl's steward, housecarl, court official, or appointed representative — so as to exercise powers or privileges not lawfully one's own. Distinct from Impersonating a Legionary, which falls under military law.
+Punishment: Confinement, forced labor, and a fine.
+12. A: Misprision
+The act of knowingly concealing or failing to report a grave crime against the Crown — including treason, espionage, sedition, or conspiracy — of which one has direct knowledge, without having participated in the offence oneself.
+Punishment: Confinement, forced labor, and a fine.
+13. A: Smuggling
+The act of importing goods into Skyrim through unofficial channels to avoid the tariffs owed to the Crown — a deliberate evasion of lawful revenue that warrants a heavier penalty than simple theft.
+Punishment: Confinement, forced labor, and a fine.
+14. A: Usury
+The act of lending coin or goods at rates of interest so excessive as to constitute exploitation of the debtor, as determined by the prevailing standards of the hold or province.
+Punishment: Confinement, forced labor, and a fine.
+15. A: Monopolisation
+The act of unlawfully seizing control of the trade in a good or service within a hold or province — through coercion, collusion, or the suppression of rivals — to the detriment of fair commerce and the general populace.
+Punishment: Confinement, forced labor, and a fine.
+16. A: Slave Trading / Unlawful Bondage
+The act of purchasing, selling, seizing, or otherwise trafficking persons into involuntary servitude. Distinct from Kidnapping in its commercial and systematic nature.
+Punishment: Death.
+17. A: Escaping Lawful Custody
+The act of escaping, attempting to escape, or knowingly assisting another individual in escaping lawful custody.
+Punishment: Confinement, forced labor, and a fine.
+________________
+Crimes against Skyrim
+1. B: Breaking of a Life Oath
+The act of breaking an oath sworn for the duration of one's life — a bond held sacred under Imperial law and the customs of Skyrim alike.
+Punishment: Death.
+2. B: Murder
+The act of intentional homicide against another person — whether premeditated or committed in the heat of passion — where death was the intended or certain consequence of the act.
+Punishment: Death.
+3. B: Attempted Murder
+The act of taking deliberate action against another person with clear intent to kill, where death was prevented only by circumstance or the intervention of others.
+Punishment: Death.
+4. B: Assault with a Deadly Weapon
+The act of causing bodily harm to another using a weapon capable of killing or grievously wounding — going beyond a common physical altercation and placing the victim's life or limb in jeopardy.
+Punishment: Forced labor and confinement.
+5. B: Manslaughter
+The act of causing the death of another through recklessness or negligence, without malicious intent — yet through conduct so careless that death was a foreseeable consequence. Where the deceased was of noble rank, the offence shall be treated with greater severity in accordance with the general provisions of this code.
+Punishment: Forced labor and confinement.
+6. B: Reckless Endangerment
+The act of conducting oneself with wanton disregard for the safety of others, placing lives in jeopardy through negligent or careless action, where death did not result.
+Punishment: Forced labor and confinement.
+7. B: Kidnapping
+The act of seizing or unlawfully detaining another person against their will by force or threat of force, for purposes of ransom, coercion, or personal grievance. Where the abduction is carried out for purposes of sale into servitude, the charge of Slave Trading shall apply instead.
+Punishment: Forced labor and confinement.
+8. B: Duelling without Sanction
+The act of engaging in private armed combat to settle a personal dispute outside the lawful bounds of trial by combat. Acting as second, organiser, or knowing witness to such a duel without reporting it to the authorities is likewise an offence.
+Punishment: Fine and confinement.
+9. B: Unlawful Use of Torture
+The act of deliberately inflicting severe pain or suffering upon a person to extract information, compel obedience, or administer unofficial punishment — outside any proceeding lawfully authorised by a competent authority.
+Punishment: Forced labor and confinement.
+________________
+Crimes against the Legion
+1. C: Insubordination
+The act of wilfully disobeying, defying, or showing open contempt toward a lawful order given by a superior officer.
+Punishment: Forced labor, demotion, and/or  pay deduction.
+2. C: Dereliction of Duty
+The act of negligently or wilfully failing to fulfil one's assigned military responsibilities, including abandonment of a post without desertion of service.
+Punishment: Forced labor and confinement.
+3. C: Desertion
+The act of abandoning one's post, unit, or assigned duties with the intent to permanently evade military service.
+Punishment: Death.
+4. C: Misuse of Imperial Resources
+The act of selling, trading, gifting, or otherwise unlawfully disposing of arms, armour, provisions, or other materiel belonging to the Imperial Legion for personal gain or without authorisation from a superior officer.
+Punishment: Forced labor till the sum of goods is replaced.
+5. C: Murder
+The act of intentional homicide against a fellow soldier or civilian by a Legionary.
+Punishment: Death.
+6. C: Looting
+The act of unlawfully taking property from civilians, the fallen, or captured enemies without authorisation from a superior officer.
+Punishment: Pay deduction.
+7. C: Theft from Fellow Soldiers
+The act of stealing the property of a fellow Legionary.
+Punishment: Forced labor, demotion, and/or pay deduction.
+8. C: Duelling
+The act of engaging in private armed combat with a fellow soldier to settle a personal dispute, outside of sanctioned trial by combat.
+Punishment: Forced labor, demotion, and/or pay deduction.
+9. C: Impersonating an Imperial official
+The act of falsely claiming membership in or authority from the Imperial Legion, whether by wearing Legion insignia, uniform, or falsely invoking Legion powers without being duly enlisted.
+Punishment: Forced labor, confinement, and a fine.
+10. C: Cowardice in Battle
+The act of fleeing from or refusing to engage the enemy in the field without lawful order to withdraw, or otherwise conducting oneself in a manner unbecoming of a soldier of the Legion.
+Punishment: Forced labor, demotion, and/or pay deduction.
+
+
+
+
+11. C: Surrender without Cause
+The act of yielding to the enemy, laying down arms, or capitulating without lawful authorisation from a superior officer, and in circumstances where continued resistance was possible. Distinct from honourable surrender made under lawful orders or when all reasonable means of resistance have been exhausted.
+Punishment: Death.
+
+
+12. C: Betrayal of Imperial Intelligence
+The act of wilfully disclosing troop positions, fortification details, supply routes, tactical plans, or other military intelligence to the enemy or to parties hostile to the Empire, whether through direct communication, deliberate negligence, or coercion yielded to without exhausting all honourable means of resistance. Distinct from Espionage in that the offender is a serving Legionary or Imperial Official who betrays information from within.
+Punishment: Death.
+________________
+Crimes against Nobility
+Nobility, as defined in later sections, will be held to trials. Only those declared as “noble” can be charged with these crimes. If a noble is found guilty of a crime by trial, then they are fined five times the normal fine amount.
+1.D: Unlawful Seizure of Land
+The act of a noble encroaching upon, occupying, or otherwise appropriating the demesne of another lord without lawful grant, inheritance, or judgment of a competent authority.
+Punishment: Stripped of noble titles and a fine.
+2.D: Failure to Answer a Call to Arms
+The act of a vassal wilfully refusing or neglecting to muster their forces when lawfully summoned by their liege for war, defence, or other lawful military purpose.
+Punishment: Stripped of noble titles and a fine.
+3.D: Debasement of Noble Rank
+The act of granting, selling, or otherwise bestowing noble titles, coats of arms, or the privileges of nobility upon another without the authority vested by the Empire or High Crown to do so.
+Punishment: Stripped of noble titles and a fine.
+4.D: Unlawful Taxation
+The act of a noble levying taxes, tolls, duties, or fees upon their subjects beyond what has been authorised by their liege, or the imposition of extortionate exactions under colour of legitimate taxation.
+Punishment: Return of funds to those taxed, and a fine will be placed on the noble.
+5.D: Negligence of Duty to Subjects
+The act of a noble wilfully or negligently failing to provide basic governance, protection, or justice to those within their lawful demesne — including failure to maintain order, adjudicate disputes, or defend subjects from known threats — in a manner that causes material harm to the populace.
+Punishment: Stripped of noble titles and a fine.
+6.D: Disputed Inheritance of Noble Title or Land
+Where a noble dies without a clear and lawful heir, or where two or more parties lay competing claim to a title, demesne, or noble estate, the matter shall be brought before the deceased's liege — or, in the case of a Jarl's seat, before the High King or Governor — for lawful adjudication. No party may occupy, administer, or take revenue from the disputed holdings prior to judgment without express permission of the presiding authority. Forcible occupation of disputed lands prior to judgment shall be treated as Unlawful Seizure of Land.
+Punishment: Forced labor, demotion, and/or pay deduction.
+________________
+Crimes against the Citizen
+Violence without Banditry
+
+
+1. E: Physical Wounding 
+To wound an individual(s) via physical force with either objects, body parts, terrain, or other such impacts, with or without weapons traditionally considered weaponry or improvised. Such a wounding shall not be considered Physical Wounding if said wound was in service of a higher criminality such as Murder. In such cases, the lesser charge of Physical Wounding will be promoted to Murder or Attempted Murder.
+Punishment: Forced labor, confinement, or fine.
+
+
+2. E: Magical Wounding
+ To wound an individual(s) via magical forces with either scrolls, staves, runes, spells, curses, hexes, jinxes, rituals, magical plagues, preternatural body parts such as (but not limited to) vampiric fangs/lycanthrope claws, or prayers beseeching fell forces to inflict harm or misfortune. Such a wounding shall not be considered Magical Wounding if said wound was in service of a higher criminality such as Murder. In such cases, the lesser charge of Magical Wounding will be promoted to Murder or Attempted Murder.
+Punishment: Forced labor, confinement, or fine.
+
+
+________________
+
+
+Unlawful Destructions
+
+
+3. E: Destruction of Personal Goods
+To destroy and/or dispose of the goods, equipment, or property of another individual that is not authorized by a lawful statute.
+Punishment: Forced labor, confinement, or fine 
+
+
+4. E: Destruction of Stolen Personal Goods
+To destroy and/or dispose of the goods, equipment, or property of another individual that is not authorized by a lawful statute when such goods, equipment, or property was obtained by way of theft.
+Punishment: Forced labor, confinement, or fine.
+
+
+________________
+
+
+Civil Thievery
+
+
+5. E: Possession of Stolen Personal Goods 
+To knowingly receive goods, equipment, or property of another individual that was obtained by way of theft without restoring them to the appropriate owner.
+Punishment: Forced labor, confinement, or fine.
+
+
+6. E: Theft of Personal Goods
+To take, remove, relocate, or otherwise remove from the possession of a lawful owner goods, equipment, or property of another individual that is not authorized by a lawful statute.
+Punishment: Forced labor, confinement, or fine.
+
+
+________________
+
+
+
+
+
+
+
+
+Disruptions of Civil Harmony
+
+
+7. E: Interference with Lawful Trade
+To knowingly and unlawfully disrupt merchants or traders, whether landed or itinerant, in the process of attempting to lawfully sell their goods, equipment, or other objects.
+Punishment: Forced labor, confinement, or fine.
+
+
+8. E: Interference with Lawful Timbering
+To knowingly and unlawfully disrupt the act of chopping wood or the creation of charcoal. This would include obstructing public facilities or the tradesman, such as preventing reasonable navigation.
+Punishment: Fine.
+
+
+9. E: Interference with Lawful Harvesting
+To knowingly and unlawfully disrupt the act of gathering herbs, crops, honey, eggs, or other produce from the wilds, public farmlands, or farmlands from which the harvester has permission to access. This would include obstructing public facilities or the tradesman, such as preventing reasonable navigation.
+Punishment: Fine.
+
+
+10. E: Interference with Lawful Hunting
+To knowingly and unlawfully disrupt the act of hunting game in the wilds, public farmlands, or private farmlands from which the hunter(s) have been given permission. This includes scaring off game, butchering game not felled by the hunter(s) pursuing the game, or obstructing in other ways the lawful hunting of game.
+Punishment: Fine.
+
+
+11. E: Unauthorized Brawling
+To engage in mutual combat with another individual(s) in an inappropriate area such as a business, temple, palace, or sacred site. The authorities of a Hold or Imperial Representative(s) may designate events or places as temporarily inappropriate for mutual combat until the conclusion of their activities in the area, not to surpass 2 hours without reauthorization.
+Punishment: Confinement and fine.
+
+
+12. E: Unauthorized Lockpicking
+To attempt to or successfully apply the use of a lockpick against a lock by which the owner of the lock did not authorize.
+Punishment: Confinement, confiscation of lockpicking tools, and fine.
+
+
+13. E: Trespass within Private Dwelling
+To enter, locked or unlocked, a private dwelling without the authorization of the property owner. Especially but not exclusively after a verbal warning.
+Punishment: Confinement and fine.
+
+
+14. E: Illegal Possession of Narcotics 
+Skooma and Moon Sugar are illegal to possess, sell, and obtain in all Empire holdings. 
+Punishment: Confinement, fine, and confiscation of all illegal items.
+
+
+________________
+Crimes against Religion
+1. F: Being a Daedric Abomination
+The state of being afflicted with lycanthropy, vampirism, or any other condition of Daedric or dark origin — and to make no effort toward a cure immediately after infection and before turning fully, or worse, to embrace that condition willingly.
+Punishment: Death.
+2. F: Sacrificial Rituals
+The act of offering a sentient creature — whether man, mer, or beast-folk — as a sacrifice in any ritual working, regardless of the power to whom the sacrifice is directed.
+Punishment: Death.
+3. F: Necromancy
+The act of raising, animating, or otherwise returning the dead to unwilling service through magical means, without authorisation from the Empire. Such acts constitute a desecration of the body, an affront to Arkay, and a violation of the peace owed to the deceased.
+Punishment: Confinement, public notice of the individual given to the College of Winterhold,  and a fine.
+4. F: Desecration of a Holy Site
+The act of defiling, vandalising, or violating a shrine, temple, chapel, or burial ground consecrated to the Divines or recognised as sacred under Imperial — including theft of holy relics, destruction of religious iconography, and the deliberate fouling of consecrated ground.
+Punishment: Confinement and fine given to the Empire.
+5. F: Daedra Worship
+The act of worshipping or rendering devotion, sacrifice, or active service to the darker Daedric Princes - those being: Mehrunes Dagon, Vaermina, Namira, Peryite, and Molag Bal, whose influence brings corruption and suffering upon the Mundus.
+Punishment: Death.
+________________
+
+
+Crimes against Magnus
+
+
+1. G: Unlicensed Conjuration
+No individual shall summon or bind Daedra or other conjured creatures in violation of Imperial law, nor shall Conjuration be employed to unlawfully harm another person, except where permitted by a recognized Imperial authority, or where reasonably necessary for self-defense.
+Punishment: A fine of 50,000 septims for a first offense. Repeated offenses may result in lobotomization or execution.
+
+
+2. G: Unsanctioned Teaching
+No one shall teach a spell to a person who is not a member of the Synod without the Synod’s leave. 
+The penalty is a fine of 500 septims for a first offense, 1,500 septims for a second offense, and 5,000 septims for a third or fourth offense. A fifth or subsequent offense is punishable by severing ties to Magnus.
+
+
+
+
+________________
+Empire
+________________
+
+
+Imperial Hierarchy
+
+
+The hierarchy of the Empire is as follows:
+
+
+Emperor: The sovereign ruler of the Empire, sitting atop the political and military structure.
+
+
+Elder Council: The main advisory and legislative body of the Empire. It is led by the High Chancellor, with a Chief Councilor serving as deputy.
+
+
+Governor: A high-ranking Imperial official appointed by the Emperor to oversee provincial civil administration, collect Imperial taxes, enforce Imperial law and decrees, and represent the interests of the Ruby Throne. The Governor shall exercise delegated Imperial authority while respecting the lawful jurisdiction of provincial rulers and other Imperial institutions.
+
+
+High King: Local monarch who has sworn fealty to the Emperor (such as the Kings of High Rock or the Jarls/rulers of other territories).
+
+
+Jarl: The lawful ruler of one of Skyrim's nine holds, exercising authority over local governance, justice, taxation, and defense. Each Jarl maintains their own court and hold guards, owing allegiance to the High King or Queen and, through the Crown of Skyrim, to the Emperor. Jarls possess considerable autonomy in the administration of their holds, subject to Imperial law. They are similar to Cyrodiil’s Counts.
+
+
+Thane: A noble title bestowed by a Jarl in recognition of service, loyalty, or distinction. Thanes may be landed or unlanded, with landed Thanes exercising authority over estates, settlements, or territories expressly granted to them by their Jarl. Unlanded Thanes retain their honorary standing and privileges without territorial jurisdiction. They are similar to Cyrodiil’s Barons.
+
+
+
+
+
+________________
+
+
+Knighthood
+________________
+
+
+Information
+Knighthood Orders are an Imperial-sanctioned collective of Knights that serve, protect and safeguard the realms of the Holy Cyrodiilic Empire of Tamriel. Holds may start up knight orders named after their keep or their hold. Jarls are the premier heads of the orders above the respected commanders.
+
+
+
+
+Hierarchy
+
+
+The hierarchy of Knights is as follows:
+
+
+* Knight Commander: The leader of a knightly order, responsible for its command, discipline, organization, and operations.
+   * Knight Commander has the acronym K.C.(Letter of Order)
+      * K.C.D. Knight Commander of the Dragon
+   * Hold Knight Commanders are Imperial Nobility but that of unlanded Thanes.
+* Knight-Banneret: A Knight of long and proven service, raised by the Knight-Commanders to command a banner of Knights. A Banneret leads their banner in the field, instructs Knights and Squires in custom and precedent, and stands witness at trials, oaths, and knightings.
+   * Knight Banneret has the acronym K.B.(Letter of Order)
+      * K.B.D. Knight Banneret of the Dragon
+* Knight: A sworn warrior bound by oath to serve their liege or order, uphold its principles, and protect those under their charge.
+   * Knight has the acronym K.(Letter of Order) 
+      * K.D. Knight of the Dragon
+   * Knights and higher of Imperial knight orders are Imperial nobility, while knights of holds are hold nobility. 
+* Squire: An individual appointed to serve and train under a Knight in preparation for knighthood.
+   * Has no acronym.
+* Page: An individual undergoing preliminary instruction in etiquette, discipline, service, and the duties of knighthood before becoming a Squire.
+________________
+Nobility
+________________
+
+
+Defining Nobility
+
+
+Nobility is a high social class with hereditary titles and the personal quality of moral excellence. The Empire has divided nobility into two categories, Imperially recognised and Hold recognised. 
+
+
+Imperial nobles are those listed in the Imperial Nobility Register (I.N.R.), which includes noble families and high ranking court positions. They will get trials and be held to a higher standard than most.
+
+
+Hold nobility is what the Jarls of Holds decide; if someone of Hold Nobility breaks a law in a different hold, then they are treated as a regular citizen in that different hold.
+Noble status and its accompanying privileges shall take legal effect only upon lawful appointment and registration by the appropriate authority. The granting or revocation of noble status after an alleged offense shall not alter the judicial rights or obligations applicable at the time of that offense.
+Noble standing granted by virtue of an appointed court office shall remain effective only during lawful service in that office, unless an independent noble title has been bestowed. Dismissal shall not extinguish lawful hereditary titles or rights acquired independently of the office.
+
+
+
+
+________________
+Hold’s Court System
+
+
+A Jarl’s court in Skyrim has six (6) official titles recognized by the Empire as nobility: Jarl, Head Steward, Court Mage, Knight Commander, Housecarl, and Thane. Only one (1) individual may occupy each position at any given time, with the sole exception of Thanes. A lawfully appointed Lord Regent shall temporarily exercise the governing authority of a Jarl and shall be recognized as Imperial nobility for the duration of their regency:
+
+
+* High King/Queen: The premier ruler and overseer of Skyrim, serving the Emperor and the Elder Council’s will.
+
+
+* Jarl: Who rule over wide tracts of land called jarldoms and are similar to Cyrodiil's own Counts. Premier authority over a hold’s decisions.
+   * The legally wedded spouse of a Jarl is recognized as Imperial nobility.
+
+
+* Lord Regent: A temporary ruler appointed to oversee and stabilize a hold during the absence, incapacity, or vacancy of its reigning Jarl.
+   * In the absence of a lawful Heir, a Lord Regent shall be appointed by the Empire or High King.
+   * Shall govern the hold until a lawful successor assumes the position of Jarl or the reigning Jarl lawfully resumes their duties.
+   * Cannot permanently transfer lands, establish or remove noble titles, or alter succession without approval from the Empire or High King.
+   * May be nominated by a sitting Jarl and elected as Jarl of the hold under their regency.
+   * Shall not exercise the voting privileges of a Jarl at a Moot.
+   * May be removed or replaced by the Empire or High King for misconduct, incapacity, resignation, or failure to fulfill their duties.
+
+
+* Jarl’s Housecarl: The sworn personal protector of the Jarl and overseer of the hold's military affairs.
+   * Below them is the Commander of the Guard, Knight Commander, and the Hold’s guard forces.
+
+
+* Jarl’s Knight Commander: The individual responsible for commanding and organizing the hold’s knight forces under the authority of the Jarl and Housecarl.
+
+
+* Heir: An individual formally appointed by a sitting Jarl as their intended successor.
+   * Every Jarl shall appoint a lawful Heir within seven (7) days of assuming office and shall maintain a lawful Heir throughout their reign.
+   * Only one (1) Heir may be lawfully appointed at any given time.
+   * Appointment as Heir shall not confer Imperial nobility, additional governing authority, or noble privileges.
+   * An Heir may retain their existing position within the hold, along with any authority, titles, and privileges lawfully associated with that position.
+   * A sitting Jarl may revoke or replace their Heir, provided such changes are formally recorded and communicated to the appropriate Imperial authority.
+   * Should the position of Heir become vacant, the Jarl shall appoint a replacement within seven (7) days.
+   * Upon the death, abdication, or lawful removal of a Jarl, the Heir shall assume the position of Lord Regent.
+   * Appointment as Heir shall not automatically confer the title of Jarl. Succession shall proceed in accordance with the Lex Imperii.
+
+
+* Jarl’s Head Steward: This role is the one in charge of all administrative matters in a hold.  
+   * They are allowed to hire stewards, but the Head Steward is the main one overseeing. 
+
+
+* Jarl’s Court Mage: This role is the one in charge of all magic and arcane matters in a hold.
+
+
+* Jarl’s Thane(s): Thanes are those in charge of minor nobles who preside over the small towns and villages. In some cases, the position of Thane is honorary, and there is no bestowment of lands.
+   * A Thane’s steward and housecarl are not Imperial nobility but hold nobility. 
+   * The legally wedded spouse of a Thane is recognized as a hold noble.
+________________
+Moots
+A Moot is a formal assembly of the Jarls of Skyrim convened to discuss matters concerning the holds, provincial governance, or Imperial affairs. There are three types of Moots: a Regular Moot, a Kingsmoot, and an Imperial Moot.
+
+
+ A Regular Moot is convened by one or more Jarls to discuss matters concerning the holds, including trade, diplomacy, territorial disputes, public affairs, and matters of mutual interest. An Imperial representative is not required to attend but may be invited where necessary.
+
+
+ A Kingsmoot is a formal assembly convened for the election of a High King or Queen or the election of a new Jarl. A representative of the Empire must be present to observe and record the proceedings. The representative may speak when requested by a Jarl or when exercising lawful Imperial authority.
+
+
+ An Imperial Moot is convened by a high-ranking Imperial official to discuss matters of Imperial governance, provincial affairs, and the obligations of the holds. Such Moots shall serve to communicate new laws, edicts, and decrees, as well as address grievances brought forth by the Jarls. Imperial Moots should be held once every two weeks or once a month, as deemed necessary by Imperial authority.
+
+
+
+
+MOOT RULES:
+
+
+1. Each hold may bring four (4) court members: the Jarl, Housecarl, Head Steward, and Court Mage.
+2. Only the Jarl may speak on behalf of their hold unless speaking privileges are delegated.
+3. In the absence of the Jarl, the Housecarl may speak on behalf of the hold.
+4. If neither the Jarl nor the Housecarl is present, the Head Steward and Court Mage may attend solely as observers.
+5. Each eligible hold shall possess one (1) vote, cast exclusively by its reigning Jarl.
+6. All topics must be established and communicated before the Moot.
+7. Moots must be scheduled at least seven (7) days in advance, excluding Emergency Moots.
+8. Jarls convening a Moot must host within their own hold, at High Hrothgar, or within the Emperor’s Tower in Solitude.
+
+
+IMPERIAL MOOT RULES:
+
+
+1. Imperial Moots shall be convened and presided over by Imperial authority.
+2. Imperial Moots shall always be held within the Emperor’s Tower in Castle Dour, Solitude.
+3. The Empire shall determine the agenda and scheduling of the Moot.
+4. Imperial representatives may speak and address matters at their discretion.
+5. Jarls may present grievances, petitions, and matters requiring Imperial attention.
+6. All general Moot Rules shall apply unless otherwise directed by Imperial authority.
+
+
+KINGSMOOT RULES:
+
+
+1. Notwithstanding the general Moot Rules, each hold may attend a Kingsmoot with its reigning Jarl and their Housecarl.
+2. To be crowned for High King, eight out of nine holds must agree on one candidate. 
+3. Only reigning Jarls of eligible holds may cast votes.
+4. An Imperial advisor shall be present and may intervene when necessary to exercise authority granted under Imperial law.
+________________
+Trials
+Trials are reserved for Nobility, Legionnaires, and Imperial Officials. Legionnaires get a subclass of trial called a “Military Tribunal,” which is detailed in the Codex Imperii. Trials are when a noble or an official gets accused of a crime. 
+Trials shall be presided over by a judge or judicial authority lawfully appointed by the Empire or the governing authority possessing jurisdiction. The presiding authority shall oversee proceedings, determine the admissibility of evidence, and ensure that judgments are rendered according to the Lex Imperii. No judge may preside over a case in which they possess a direct personal interest. A person acquitted or lawfully convicted of an offense shall not be tried again for the same act under the same charge, except where material evidence of judicial corruption or fraud is established. Appeals may be submitted to a superior court or governing authority where permitted by Imperial law. The Emperor retains the authority to grant pardons or commute sentences.
+Any noble trial involving a reigning Jarl shall fall under Imperial jurisdiction. No judgment resulting in the dethronement or execution of a reigning Jarl shall be enforced without express authorization from the Empire.
+The accused shall be informed of the charges brought against them and afforded the opportunity to present evidence, call witnesses, appoint a representative, and respond to accusations.
+ 
+
+
+Death or Abdication, or Removal of a Jarl
+Upon the death, abdication, or lawful permanent removal of a Jarl, the lawfully appointed Heir shall assume the position of Lord Regent to govern and stabilize the hold until a successor is elected. In the absence of a lawful Heir, the Empire or High King shall appoint a temporary Lord Regent.
+ An Imperial Moot or Kingsmoot shall be convened within seven (7) days following the vacancy of the Jarl’s throne to determine the future ruler of the hold. 
+ Each eligible hold may nominate one (1) candidate endorsed by its reigning Jarl. The acting Lord Regent shall be eligible for nomination. Multiple holds may nominate the same candidate.
+ Nominees shall be permitted to present their case before the assembled Jarls. A candidate must receive the support of at least six (6) of the eight (8) eligible holds to be elected. Should no candidate obtain the required votes, no eligible candidate be nominated, or the Moot fail to convene within the prescribed period, the Empire or High King shall exercise final authority in determining the succession.
+ The eight (8) eligible holds shall consist of those other than the hold undergoing succession. Each eligible hold shall possess one (1) vote. Vacancies, abstentions, or failure to attend shall not reduce the required voting threshold unless expressly authorized by Imperial authority.
+The Empire reserves the authority to provide protection to a reigning Jarl where a threat to their life exists, for such duration as Imperial authority deems necessary.
+ A Jarl may not campaign for or assume rulership of another hold while retaining their current position. To seek rulership of another hold, the Jarl must first abdicate, and succession shall proceed in accordance with the provisions established herein.
+ Abdication shall constitute the voluntary and permanent relinquishment of a Jarl’s title, authority, and responsibilities. Abdication must be formally communicated to the Empire or High King and shall take effect upon its formal recognition. Failure to secure another position shall not restore the former title.
+ An Heir shall be considered lawful only when formally designated by the reigning Jarl and recorded through the recognized authority of the hold. Such designation shall be subject to Imperial law and may be contested where fraud, coercion, illegitimacy, or unlawful appointment is demonstrated.
+ Where a designated Heir is deceased, unable, unwilling, absent, or legally ineligible to assume the position of Lord Regent, succession shall proceed as though no lawful Heir had been named.
+ All nominations and votes within a Moot shall be conducted free from bribery, coercion, and unlawful intimidation. A Jarl with a direct personal or familial interest in a nomination must disclose that interest before voting. Such disclosure shall not automatically disqualify the Jarl unless otherwise determined by Imperial law.
+ Where a Jarl is unable or unwilling to fulfill their duties for a prolonged period, the High King or Imperial authority may appoint a temporary Lord Regent following reasonable inquiry. Such appointment shall not constitute permanent removal from office.
+ A reigning Jarl may only be forcibly removed from office following a lawful noble trial under Imperial jurisdiction. Upon permanent removal, succession shall proceed in accordance with the provisions established herein.
+ All appointments, abdications, removals, election results, and transfers of governing authority shall be formally recorded and communicated to the Empire.
+   The Empire or High King shall be responsible for ensuring that a succession Moot is convened within the prescribed period. Failure to attend or refusal to participate shall not invalidate an otherwise lawful succession proceeding.
+Death or Abdication of a Count
+Upon the death or abdication of a Count, succession shall proceed in accordance with lawful inheritance and Imperial recognition. In the absence of a lawful heir, the Empire shall appoint a temporary Lord Regent to govern and stabilize the county until a successor is determined.
+ Seven (7) days following the death of a Count shall constitute a mandatory mourning period for the county.
+Election of a High King or Queen
+Upon the death, abdication, or lawful removal of the High King or Queen, a Kingsmoot shall be convened to elect a successor from among the reigning Jarls of Skyrim. Each reigning Jarl shall possess one (1) vote.
+
+
+ A candidate must receive the support of at least eight (8) of the nine (9) holds. The elected candidate shall assume the title upon formal recognition by the Empire.
+
+
+ Should no candidate receive the required votes, the matter shall be referred to Imperial authority for final determination.
+________________
+Imperial Edicts
+________________
+
+
+Here are the Imperial Edicts in short form:
+
+
+Edict of Winterhold: Winterhold is a Jarldom under fealty to the High King/Queen and the Empire. The College of Winterhold is not under the eye of the Empire due to the age of the institution being older than the Empire. While they do not answer to the Empire, when not on the campus grounds, they must follow the Lex Imperii. 
+
+
+Edict of Morrowind: Morrowind is a protectorate of the Empire. They have their own government with the Grand Council and sovereignty. Citizens in Morrowind must follow their laws, and citizens in the Empire must follow their laws. 
+
+
+Edict of Eastmarch: Following the end of the Stormcloak rebellion of 4E 201, Stormcloak memorabilia is hereby outlawed in the Empire. Due to their open rebellious and anti-White-Gold Concordat actions. The act of trying to reignite the Stormcloaks is seen as High Treason against the Empire. Following the death of Ulfric Stormcloak, the status of Jarl was given to the family of the Goat-Slayers due to their help with fighting the rebellion during the war. 
+
+
+Edict of Orsinium: The Empire recognizes the traditional autonomy of Orsimer strongholds and their right to govern themselves under the Code of Malacath. Each stronghold shall remain under the authority of its respective Chieftain, free from the internal governance of the Jarls. Outside the recognized boundaries of their strongholds, the Orsimer shall remain subject to the Lex Imperii and applicable hold laws.
+
+
+White-Gold Concordat: The Empire recognizes and shall uphold the provisions of the White-Gold Concordat. Its terms shall take precedence over the Lex Imperii and all Hold laws where a direct conflict exists. All Imperial subjects, including Jarls, nobility, and members of the Imperial Legion, shall be subject to its provisions without exemption. The Thalmor shall retain the authority granted to them under the Concordat, and Imperial authorities shall cooperate accordingly.
